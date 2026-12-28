@@ -7,7 +7,8 @@ extends CanvasLayer
 ##   lenta, deslizar el pulgar hacia la flecha es la esquiva (W/A/S/D).
 ## - Pulgar derecho: arrastrar para mirar. En cámara lenta, arrastrar dibuja
 ##   la técnica (como dejar pulsado el clic y mover el ratón).
-## - Botones: los dos puños (grandes, abajo a la derecha), Concentración
+## - Botones: los dos puños (grandes, abajo a la derecha; deslizando el dedo
+##   que pega también se mira), Concentración
 ##   (se toca una vez para entrar en cámara lenta y otra para salir: así no
 ##   hace falta un tercer dedo), Comer, Usar, y arriba Pausa, Mapa y Mochila.
 ## - Con un menú abierto: una X arriba a la derecha que hace de Esc.
@@ -31,6 +32,11 @@ var _dedo_joy := -1
 var _joy_base := Vector2.ZERO
 var _joy_pos := Vector2.ZERO
 var _dedo_mira := -1
+## Última posición de cada dedo. El desplazamiento se calcula aquí: en el
+## navegador, Godot 4.3 lo calcula restando la posición de otro dedo cuando
+## solo se mueve uno (DisplayServerWeb::_touch_callback usa el hueco del
+## evento, no el dedo), y la cámara pegaba saltos al mover y mirar a la vez.
+var _ultima := {}
 var _trazando := false
 var _fuerza := {}  ## acción de moverse -> fuerza mandada
 var _corriendo := false
@@ -158,15 +164,28 @@ func _input(event: InputEvent) -> void:
 	if event is InputEventScreenTouch:
 		var t := event as InputEventScreenTouch
 		if t.pressed:
+			_ultima[t.index] = t.position
 			_tocar(t.index, t.position)
 		else:
+			_ultima.erase(t.index)
 			_levantar(t.index)
 	elif event is InputEventScreenDrag:
 		var d := event as InputEventScreenDrag
+		var mov: Vector2 = d.position - _ultima.get(d.index, d.position)
+		_ultima[d.index] = d.position
 		if d.index == _dedo_joy:
 			_joy_pos = d.position
-		elif d.index == _dedo_mira:
-			Entrada.sumar_mirada(d.relative * N("sensibilidad_mirar"))
+		elif d.index == _dedo_mira or _dedo_en_puno(d.index):
+			# El pulgar que pega también apunta si se desliza (como el botón
+			# de disparo de los juegos de móvil).
+			Entrada.sumar_mirada(mov * N("sensibilidad_mirar"))
+
+
+func _dedo_en_puno(dedo: int) -> bool:
+	for bt in _botones:
+		if bt.dedo == dedo and (bt.id == "der" or bt.id == "izq"):
+			return true
+	return false
 
 
 func _tocar(dedo: int, p: Vector2) -> void:

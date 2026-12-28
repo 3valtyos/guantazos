@@ -531,8 +531,11 @@ func _process(delta: float) -> void:
 	visible = mostrar
 	_gotear(delta)
 	# Vaivén al mirar: muelle amortiguado
-	_sway_vel += (-90.0 * _sway - 12.0 * _sway_vel) * delta
-	_sway += _sway_vel * delta
+	var pasos := ceili(delta * 120.0)  # pasos cortos: estable con pocos fps
+	var h := delta / maxf(pasos, 1)
+	for _i in pasos:
+		_sway_vel += (-90.0 * _sway - 12.0 * _sway_vel) * h
+		_sway += _sway_vel * h
 	_sway = _sway.limit_length(0.08)
 	# Balanceo al andar (figura de ocho)
 	var amp := clampf(velocidad_andar / 4.0, 0.0, 1.6) * movimiento * Numeros.f("efectos", "balanceo_andar")

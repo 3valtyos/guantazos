@@ -4,6 +4,7 @@ extends Camera3D
 ## inclinaciones. Todo se escala con la opción de movimiento de cámara.
 
 const FOV_BASE := 72.0
+const PASO_MUELLE := 1.0 / 120.0  ## segundos por paso de los muelles
 
 var _trauma := 0.0
 var fov_base := FOV_BASE  ## se puede animar (cinemáticas)
@@ -80,8 +81,15 @@ func _process(delta: float) -> void:
 	var rx := _ruido.get_noise_2d(_t, 0.0) * 4.0 * s
 	var ry := _ruido.get_noise_2d(0.0, _t) * 4.0 * s
 	var rz := _ruido.get_noise_2d(_t, _t) * 6.0 * s
-	_fov_vel += (-140.0 * _fov_extra - 14.0 * _fov_vel) * dt
-	_fov_extra += _fov_vel * dt
+	# Los muelles avanzan en pasos cortos: con pasos largos (pocos
+	# fotogramas por segundo) se descontrolaban y la cámara temblaba.
+	var pasos := ceili(dt / PASO_MUELLE)
+	var h := dt / maxf(pasos, 1)
+	for _i in pasos:
+		_fov_vel += (-140.0 * _fov_extra - 14.0 * _fov_vel) * h
+		_fov_extra += _fov_vel * h
+		_empuje_vel += (-260.0 * _empuje - 20.0 * _empuje_vel) * h
+		_empuje += _empuje_vel * h
 	var z := 0.0
 	if _zoom_t >= 0.0:
 		_zoom_t += dt
@@ -92,8 +100,6 @@ func _process(delta: float) -> void:
 	fov = fov_base + _fov_extra * m - z * m
 	_inclinacion = lerpf(_inclinacion, 0.0, 1.0 - exp(-6.0 * dt))
 	_golpe = _golpe.lerp(Vector2.ZERO, 1.0 - exp(-7.0 * dt))
-	_empuje_vel += (-260.0 * _empuje - 20.0 * _empuje_vel) * dt
-	_empuje += _empuje_vel * dt
 	_empuje = _empuje.clamp(Vector3.ONE * -14.0, Vector3.ONE * 14.0)
 	var e := _empuje * m
 	rotation_degrees = Vector3(rx + _golpe.y * m + e.x, ry + _golpe.x * m + e.y, rz + _inclinacion * m - _golpe.x * 0.6 * m + e.z)

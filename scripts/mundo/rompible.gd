@@ -98,7 +98,10 @@ func _romper(desde: Node3D) -> void:
 
 
 func _process(delta: float) -> void:
-	_vel += (-_resorte * 260.0 - _vel * 14.0) * delta
-	_resorte += _vel * delta
+	var pasos := ceili(delta * 120.0)  # pasos cortos: estable con pocos fps
+	var h := delta / maxf(pasos, 1)
+	for _i in pasos:
+		_vel += (-_resorte * 260.0 - _vel * 14.0) * h
+		_resorte += _vel * h
 	if _modelo and not _roto:
 		_modelo.scale = Vector3(1.0 + _resorte * 0.12, 1.0 - _resorte * 0.2, 1.0 + _resorte * 0.12)
