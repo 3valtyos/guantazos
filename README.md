@@ -6,7 +6,7 @@ Te echan del gimnasio y te tiran tus trastos. Entre ellos, los guantes del campe
 
 ## ▶️ [Jugar ahora](https://3valtyos.github.io/guantazos/)
 
-🕹️ [Jugar en itch.io](https://3valtyos.itch.io/guantazos) · 💻 [Descargar para Windows](https://3valtyos.github.io/guantazos/descargas/guantazos_windows.zip) · 📺 [YouTube](https://www.youtube.com/@3valtyos) · 🎵 [TikTok](https://www.tiktok.com/@3valtyos) · 💬 [Cuéntame tu idea o un fallo](https://github.com/3valtyos/guantazos/issues)
+🕹️ [Jugar en itch.io](https://3valtyos.itch.io/guantazos) · 💻 [Descargar para Windows](https://3valtyos.github.io/guantazos/descargas/guantazos_windows.zip) · ▶️ [Tráiler](https://youtu.be/_6Q2jdcg4l4) · 📺 [YouTube](https://www.youtube.com/@3valtyos) · 🎵 [TikTok](https://www.tiktok.com/@3valtyos) · 💬 [Cuéntame tu idea o un fallo](https://github.com/3valtyos/guantazos/issues)
 
 Es gratis. Se juega en el navegador (ordenador o móvil en horizontal) o con la versión para Windows. En español, English, Français y Deutsch.
 
