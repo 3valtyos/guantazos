@@ -1,0 +1,4 @@
+# Godot: caché que se rehace sola al abrir el proyecto
+.godot/
+*.tmp
+build/

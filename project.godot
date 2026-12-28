@@ -1,0 +1,57 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Guantazos"
+config/version="1.0"
+run/main_scene="res://escenas/principal.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon="res://icono.png"
+config/windows_native_icon="res://icono.ico"
+boot_splash/bg_color=Color(0.07, 0.05, 0.08, 1)
+boot_splash/image="res://web/pantalla_carga.png"
+boot_splash/fullsize=true
+boot_splash/use_filter=true
+
+[autoload]
+
+Numeros="*res://scripts/nucleo/numeros.gd"
+Tiempo="*res://scripts/nucleo/tiempo.gd"
+Sonido="*res://scripts/nucleo/sonido.gd"
+Ajustes="*res://scripts/nucleo/ajustes.gd"
+Entrada="*res://scripts/nucleo/entrada.gd"
+Partida="*res://scripts/nucleo/partida.gd"
+Captura="*res://scripts/nucleo/captura.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1600
+window/size/window_height_override=900
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[internationalization]
+
+locale/translations=PackedStringArray("res://idiomas/textos.es.translation", "res://idiomas/textos.en.translation", "res://idiomas/textos.fr.translation", "res://idiomas/textos.de.translation")
+
+[physics]
+
+common/physics_ticks_per_second=60
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1

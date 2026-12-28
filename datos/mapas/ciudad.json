@@ -1,0 +1,231 @@
+{
+	"_nota": "La ciudad definitiva (decisión del autor): el primer barrio en el borde y el barrio final, Rico abandonado, en el centro. Los barrios están pegados: la calle de salida de uno sigue en la del siguiente, sin hueco. Orden: Borrachos, Obras, Playa, Futbolero, Jubilados, Cayetano, Fantasma (7, al sur de Cayetano), Superhéroes (8) y el final. Al vencer a Fantasma se vuelve por Cayetano, que se abre al oeste hacia Superhéroes; desde Superhéroes se sube al barrio final. Ajedrez ya no está.",
+	"centro": [
+		235,
+		176
+	],
+	"barrios": [
+		{
+			"id": "borrachos",
+			"origen": [
+				0,
+				0
+			],
+			"tam": [
+				150,
+				125
+			]
+		},
+		{
+			"id": "obras",
+			"origen": [
+				150,
+				-38
+			],
+			"tam": [
+				160,
+				135
+			]
+		},
+		{
+			"id": "playa",
+			"origen": [
+				310,
+				-52
+			],
+			"tam": [
+				170,
+				140
+			]
+		},
+		{
+			"id": "futbolero",
+			"origen": [
+				310,
+				88
+			],
+			"tam": [
+				170,
+				140
+			]
+		},
+		{
+			"id": "jubilados",
+			"origen": [
+				310,
+				228
+			],
+			"tam": [
+				160,
+				140
+			]
+		},
+		{
+			"id": "cayetano",
+			"origen": [
+				150,
+				228
+			],
+			"tam": [
+				160,
+				140
+			]
+		},
+		{
+			"id": "superheroes",
+			"origen": [
+				-10,
+				228
+			],
+			"tam": [
+				160,
+				131
+			]
+		},
+		{
+			"id": "fantasma",
+			"origen": [
+				150,
+				368
+			],
+			"tam": [
+				160,
+				140
+			]
+		},
+		{
+			"id": "rico",
+			"origen": [
+				0,
+				125
+			],
+			"tam": [
+				310,
+				103
+			]
+		}
+	],
+	"reservados": [],
+	"enlaces": [
+		{
+			"de": "borrachos",
+			"a": "obras",
+			"abre": "borrachos:jefe_vencido",
+			"puntos": [
+				[
+					146,
+					26
+				],
+				[
+					154,
+					26
+				]
+			]
+		},
+		{
+			"de": "obras",
+			"a": "playa",
+			"abre": "obras:jefe_vencido",
+			"puntos": [
+				[
+					306,
+					2
+				],
+				[
+					314,
+					2
+				]
+			]
+		},
+		{
+			"de": "playa",
+			"a": "futbolero",
+			"abre": "playa:jefe_vencido",
+			"puntos": [
+				[
+					366,
+					84
+				],
+				[
+					366,
+					92
+				]
+			]
+		},
+		{
+			"de": "futbolero",
+			"a": "jubilados",
+			"abre": "futbolero:jefe_vencido",
+			"puntos": [
+				[
+					380,
+					224
+				],
+				[
+					380,
+					232
+				]
+			]
+		},
+		{
+			"de": "jubilados",
+			"a": "cayetano",
+			"abre": "jubilados:jefe_vencido",
+			"puntos": [
+				[
+					306,
+					324
+				],
+				[
+					314,
+					324
+				]
+			]
+		},
+		{
+			"de": "cayetano",
+			"a": "fantasma",
+			"abre": "cayetano:jefe_vencido",
+			"puntos": [
+				[
+					276,
+					364
+				],
+				[
+					276,
+					372
+				]
+			]
+		},
+		{
+			"de": "cayetano",
+			"a": "superheroes",
+			"abre": "fantasma:jefe_vencido",
+			"puntos": [
+				[
+					146,
+					300
+				],
+				[
+					154,
+					300
+				]
+			]
+		},
+		{
+			"de": "superheroes",
+			"a": "rico",
+			"abre": "superheroes:jefe_vencido",
+			"puntos": [
+				[
+					128,
+					224
+				],
+				[
+					128,
+					232
+				]
+			]
+		}
+	]
+}

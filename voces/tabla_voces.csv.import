@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://da3qajof56k44"
+
+[deps]
+
+files=["res://voces/tabla_voces.voz.translation", "res://voces/tabla_voces.idioma.translation", "res://voces/tabla_voces.archivo.translation"]
+
+source_file="res://voces/tabla_voces.csv"
+dest_files=["res://voces/tabla_voces.voz.translation", "res://voces/tabla_voces.idioma.translation", "res://voces/tabla_voces.archivo.translation"]
+
+[params]
+
+compress=true
+delimiter=0

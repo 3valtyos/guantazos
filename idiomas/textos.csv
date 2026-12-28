@@ -1,0 +1,569 @@
+keys,es,en,fr,de
+HUD_QUEDAN,Quedan %d,%d left,Encore %d,Noch %d
+HUD_LIBERADO,¡Barrio liberado!,Neighbourhood freed!,Quartier libéré !,Viertel befreit!
+HUD_COMIDA,Comida %d/%d,Food %d/%d,Nourriture %d/%d,Essen %d/%d
+TECLA_CLIC_IZQ,Clic izquierdo,Left click,Clic gauche,Linksklick
+TECLA_CLIC_DER,Clic derecho,Right click,Clic droit,Rechtsklick
+PERSONAJE_TAMBALEANTE,El Tambaleante,The Staggerer,Le Titubant,Der Torkler
+PERSONAJE_CUNADO,El Cuñado,The Brother-in-Law,Le Beau-Frère,Der Schwager
+PERSONAJE_ABRAZAFAROLAS,El Abrazafarolas,The Lamppost Hugger,Le Câlineur de Lampadaires,Der Laternenumarmer
+PERSONAJE_CAMARERO,El Camarero Harto,The Fed-up Waiter,Le Serveur à Bout,Der genervte Kellner
+PERSONAJE_DORMIDO,El Dormido,The Sleeper,Le Dormeur,Der Schläfer
+PERSONAJE_ABSTEMIO,El Abstemio,The Teetotaller,L'Abstinent,Der Abstinenzler
+PERSONAJE_BORRACHO,El borracho,The Drunkard,L'Ivrogne,Der Trunkenbold
+PERSONAJE_PEOR_QUE_TU,Alguien aún peor que tú,Someone even worse than you,Quelqu’un de pire que toi,"Einer, der noch schlechter ist als du"
+PERSONAJE_ENTRENADOR,El entrenador,The coach,L'entraîneur,Der Trainer
+CUNADO_BLA,"Bla, bla, bla… que yo de esto sé mucho…","Blah, blah, blah… I know all about this…","Bla, bla, bla… Moi, je m’y connais…","Bla, bla, bla… Ich kenn mich da aus…"
+DORMIDO_DESPIERTA,¿Eh? ¿Qué? ¿Quién?,Huh? What? Who?,Hein ? Quoi ? Qui ?,Hä? Was? Wer?
+JEFE_SE_RIE,¡JA JA JA! ¿Eso es todo?,HA HA HA! Is that all?,HA HA HA ! C'est tout ?,HA HA HA! Ist das alles?
+TUTORIAL_PAUSA_JEFE,Unos segundos antes de que entre el jefe: aprovecha para comer (Q).,A few seconds before the boss steps in: grab a bite (Q).,Quelques secondes avant le chef : mange un morceau (Q).,"Ein paar Sekunden, bevor der Boss kommt: iss etwas (Q)."
+TUTORIAL_AGARRE,¡Te ha agarrado! Alterna clic izquierdo y derecho para soltarte.,You've been grabbed! Alternate left and right click to break free.,On t’a attrapé ! Alterne clic gauche et clic droit pour te libérer.,"Du wirst festgehalten! Klicke abwechselnd links und rechts, um dich zu befreien."
+TUTORIAL_BOTELLAZO,¡La botella se ha roto! Está indefenso: ¡ahora!,The bottle broke! He's defenceless: now!,La bouteille s’est cassée ! Il est sans défense : vas-y !,Die Flasche ist zerbrochen! Er ist wehrlos: jetzt!
+BOTIN_MONEDAS,%d monedas,%d coins,%d pièces,%d Münzen
+BOTIN_COMIDA_UNA,algo de comida,some food,de la nourriture,etwas Essen
+BOTIN_COMIDA_VARIAS,%d raciones de comida,%d portions of food,%d portions de nourriture,%d Portionen Essen
+BOTIN_Y, y , and , et , und 
+BOTIN_ENTRE_LOS_CUERPOS,Entre los cuerpos has encontrado %s.,Among the bodies you found %s.,"Parmi les corps, tu as trouvé %s.",Zwischen den Körpern hast du %s gefunden.
+BOTIN_NADA,Entre los cuerpos no había nada.,There was nothing among the bodies.,Il n'y avait rien parmi les corps.,Zwischen den Körpern war nichts.
+BOTIN_RETO,¡Reto cumplido! Dinero extra.,Challenge complete! Extra money.,Défi réussi ! Argent en plus.,Herausforderung geschafft! Extra-Geld.
+BOTIN_NO_CABE,No te cabe más comida.,You can't carry more food.,Tu ne peux plus porter de nourriture.,Du kannst kein Essen mehr tragen.
+HUD_MONEDAS,%d monedas,%d coins,%d pièces,%d Münzen
+TECNICA_GANCHO_AL_CIELO,¡Gancho al cielo!,Uppercut to the Sky!,Uppercut vers le ciel !,Aufwärtshaken in den Himmel!
+BARRIO_BORRACHOS,Barrio de los borrachos,The Drunks' Quarter,Le Quartier des Ivrognes,Das Säuferviertel
+CAPITULO_1,Capítulo 1,Chapter 1,Chapitre 1,Kapitel 1
+CARTEL_GIMNASIO,GIMNASIO,BOXING GYM,SALLE DE BOXE,BOXHALLE
+CARTEL_BAR_JEFE,BAR EL BOTELLAZO,THE BOTTLE BAR,BAR LA BOUTEILLE,BAR ZUR FLASCHE
+CARTEL_BAR_CERRADO,CERRADO,CLOSED,FERMÉ,GESCHLOSSEN
+CARTEL_PUESTO,COMIDA,FOOD,BOUFFE,IMBISS
+PRESENTACION_PELEAR,CLIC PARA PELEAR,CLICK TO FIGHT,CLIQUE POUR TE BATTRE,KLICKEN ZUM KÄMPFEN
+PRESENTACION_INVENTARIO,Tab: cambiar guantes y técnicas,Tab: change gloves and techniques,Tab : changer de gants et de techniques,Tab: Handschuhe und Techniken wechseln
+PUESTO_COMPRAR,%s: comprar %s (%d monedas),%s: buy %s (%d coins),%s : acheter %s (%d pièces),%s: %s kaufen (%d Münzen)
+PUESTO_SIN_DINERO,No tienes dinero suficiente.,You don't have enough money.,Tu n'as pas assez d'argent.,Du hast nicht genug Geld.
+PUESTO_GRACIAS,"¡Gracias, campeón!","Thanks, champ!","Merci, champion !","Danke, Champ!"
+JEFE_REVANCHA,%s: revancha con todos sus matones,%s: rematch with all his thugs,%s : revanche avec tous ses gros bras,%s: Revanche mit all seinen Schlägern
+JEFE_DEL_BARRIO,Jefe del %s,Boss of the %s,Chef · %s,Boss · %s
+GIMNASIO_CERRADO,El gimnasio está cerrado.,The gym is closed.,La salle est fermée.,Die Halle ist geschlossen.
+GUANTES_ROBADOS,¡GUANTES ROBADOS!,GLOVES STOLEN!,GANTS VOLÉS !,HANDSCHUHE GEKLAUT!
+GUANTES_CAMPEON,Guantes del campeón,Champion's gloves,Gants du champion,Handschuhe des Champions
+GUANTES_CRISTAL,Guantes de cristal,Glass gloves,Gants de verre,Glashandschuhe
+GUANTES_DORADO_CRISTAL,Guantes de cristal dorados,Golden glass gloves,Gants de verre dorés,Goldene Glashandschuhe
+CONTINUARA,CONTINUARÁ…,TO BE CONTINUED…,À SUIVRE…,FORTSETZUNG FOLGT…
+CONTINUARA_SUB,Puedes seguir jugando en el barrio.,You can keep playing in the quarter.,Tu peux continuer à jouer dans le quartier.,Du kannst im Viertel weiterspielen.
+MAESTRO_EN_EL_MAPA,El escondite del maestro está marcado en el mapa.,The master's hideout is marked on the map.,La cachette du maître est marquée sur la carte.,Das Versteck des Meisters ist auf der Karte markiert.
+TECNICA_APRENDIDA,¡TÉCNICA APRENDIDA!,TECHNIQUE LEARNED!,TECHNIQUE APPRISE !,TECHNIK GELERNT!
+TUTORIAL_TECNICAS,"En una pelea, mantén %s, deja pulsado el clic y arrastra el ratón hacia arriba; al soltar sale el Gancho al cielo. Gasta energía.","In a fight, hold %s, keep the mouse button pressed and drag upwards; let go to throw the Uppercut to the Sky. It costs energy.","En combat, maintiens %s, garde le bouton de la souris enfoncé et glisse vers le haut ; relâche pour lancer l’Uppercut vers le ciel. Ça coûte de l’énergie.","Halte im Kampf %s gedrückt, drücke die Maustaste und zieh nach oben; lass los, um den Aufwärtshaken in den Himmel zu schlagen. Kostet Energie."
+TUTORIAL_COMER,Te queda poca vida. Pulsa %s para comer.,You're low on health. Press %s to eat.,Tu manques de vie. Appuie sur %s pour manger.,"Du hast wenig Leben. Drück %s, um zu essen."
+RETO_SIN_QUE_TE_TOQUEN,Reto: gana sin que te toquen.,Challenge: win without getting hit.,Défi : gagner sans être touché.,"Herausforderung: gewinnen, ohne getroffen zu werden."
+DESPERTAR_DONDE_ESTOY,¿Dónde estoy?,Where am I?,Où suis-je ?,Wo bin ich?
+PARTIDA_GUARDADA,Partida guardada.,Game saved.,Partie sauvegardée.,Spiel gespeichert.
+MAPA_TITULO,Mapa,Map,Carte,Karte
+PAUSA_TITULO,PAUSA,PAUSED,PAUSE,PAUSE
+PAUSA_SEGUIR,Seguir,Resume,Reprendre,Weiter
+PAUSA_GUARDAR,Guardar,Save,Sauvegarder,Speichern
+PAUSA_SALIR,Salir al menú,Quit to menu,Retour au menu,Zum Menü
+PAUSA_SALIR_PELEA,Salir (cuenta como derrota),Quit (counts as a defeat),Quitter (compte comme une défaite),Beenden (zählt als Niederlage)
+MENU_OPCIONES,Opciones,Options,Options,Optionen
+MENU_VOLVER,Volver,Back,Retour,Zurück
+OPCIONES_TITULO,OPCIONES,OPTIONS,OPTIONS,OPTIONEN
+OPCIONES_VOLUMEN_GENERAL,Volumen general,Master volume,Volume général,Gesamtlautstärke
+OPCIONES_VOLUMEN_MUSICA,Música,Music,Musique,Musik
+OPCIONES_VOLUMEN_EFECTOS,Efectos,Sound effects,Effets sonores,Soundeffekte
+OPCIONES_VOLUMEN_VOCES,Voces,Voices,Voix,Stimmen
+OPCIONES_FILTRO,Intensidad del filtro,Filter intensity,Intensité du filtre,Filterstärke
+OPCIONES_MOVIMIENTO_CAMARA,Movimiento de cámara,Camera motion,Mouvement de caméra,Kamerabewegung
+OPCIONES_SENSIBILIDAD,Sensibilidad del ratón,Mouse sensitivity,Sensibilité de la souris,Mausempfindlichkeit
+OPCIONES_IDIOMA_SUBTITULOS,Subtítulos,Subtitles,Sous-titres,Untertitel
+OPCIONES_IDIOMA_VOCES,Voces,Voices,Voix,Stimmen
+OPCIONES_COLORES_ALTERNATIVOS,Colores alternativos (rojo difícil de ver),Alternative colours (hard-to-see red),Couleurs alternatives (rouge peu visible),Alternative Farben (schwer erkennbares Rot)
+OPCIONES_TECLAS,Teclas,Controls,Commandes,Steuerung
+OPCIONES_PULSA_TECLA,Pulsa una tecla…,Press a key…,Appuie sur une touche…,Drück eine Taste…
+IDIOMA_ES,Español,Spanish,Espagnol,Spanisch
+IDIOMA_EN,Inglés,English,Anglais,Englisch
+ACCION_MOVER_ADELANTE,Adelante / esquivar abajo,Forward / dodge low,Avancer / esquive basse,Vorwärts / tief ausweichen
+ACCION_MOVER_ATRAS,Atrás / esquivar arriba,Back / dodge high,Reculer / esquive haute,Rückwärts / hoch ausweichen
+ACCION_MOVER_IZQUIERDA,Izquierda / esquivar,Left / dodge,Gauche / esquive,Links / ausweichen
+ACCION_MOVER_DERECHA,Derecha / esquivar,Right / dodge,Droite / esquive,Rechts / ausweichen
+ACCION_PUNETAZO_IZQUIERDO,Puño izquierdo,Left fist,Poing gauche,Linke Faust
+ACCION_PUNETAZO_DERECHO,Puño derecho,Right fist,Poing droit,Rechte Faust
+ACCION_CONCENTRAR,Correr / cámara lenta,Run / slow motion,Courir / ralenti,Rennen / Zeitlupe
+ACCION_COMER,Comer,Eat,Manger,Essen
+ACCION_INTERACTUAR,Interactuar,Interact,Interagir,Interagieren
+ACCION_INVENTARIO,Inventario,Inventory,Inventaire,Inventar
+ACCION_MAPA,Mapa,Map,Carte,Karte
+ACCION_MENU,Menú,Menu,Menu,Menü
+ACCION_LIMPIAR_ARENA,Limpiar la arena (Playa),Clear the sand (Beach),Enlever le sable (Plage),Sand wegwischen (Strand)
+INVENTARIO_TITULO,INVENTARIO,INVENTORY,INVENTAIRE,INVENTAR
+INVENTARIO_NO_EN_PELEA,Durante la pelea no puedes cambiar guantes ni técnicas.,You can't change gloves or techniques during a fight.,Impossible de changer de gants ou de techniques en plein combat.,Im Kampf kannst du Handschuhe und Techniken nicht wechseln.
+INVENTARIO_TECNICAS,Técnicas,Techniques,Techniques,Techniken
+INVENTARIO_GUANTES,Guantes,Gloves,Gants,Handschuhe
+INVENTARIO_COMIDA,Comida,Food,Nourriture,Essen
+INVENTARIO_VACIO,(vacío),(empty),(vide),(leer)
+INVENTARIO_SIN_TECNICAS,Aún no sabes ninguna técnica.,You don't know any techniques yet.,Tu ne connais encore aucune technique.,Du kennst noch keine Technik.
+INVENTARIO_SIN_COMIDA,No llevas comida.,You have no food.,Tu n'as pas de nourriture.,Du hast kein Essen.
+INVENTARIO_MANO_I,Mano izquierda,Left hand,Main gauche,Linke Hand
+INVENTARIO_MANO_D,Mano derecha,Right hand,Main droite,Rechte Hand
+INVENTARIO_COLECCION,Colección,Collection,Collection,Sammlung
+INVENTARIO_MEJOR,mejor: %d matones,best: %d thugs,record : %d gros bras,Rekord: %d Schläger
+INVENTARIO_LIMITE,%d de %d,%d of %d,%d sur %d,%d von %d
+COMIDA_MALA,Bocadillo,Sandwich,Sandwich,Sandwich
+COMIDA_BUENA,Pizza,Pizza,Pizza,Pizza
+COMIDA_MUY_BUENA,Tarta,Cake,Gâteau,Torte
+COMIDA_RECUPERACION,Lentejas,Lentils,Lentilles,Linsen
+VECINO_RISA_1,"¡Mira, el de los guantes gigantes! ¡Ja, ja!","Look, it's the guy with the giant gloves! Ha ha!","Regardez, le type aux gants géants ! Ha ha !","Schaut mal, der mit den Riesenhandschuhen! Ha ha!"
+VECINO_RISA_2,¿Tú? ¿Boxeando? Anda ya.,You? Boxing? Come off it.,Toi ? Boxer ? Arrête.,Du? Boxen? Ach komm.
+VECINO_RISA_3,Te van a dar hasta en el carné de identidad.,They're going to beat you black and blue.,Ils vont te mettre en bouillie.,Die verprügeln dich nach Strich und Faden.
+VECINO_DUDA_1,Oye… dicen que has tumbado a unos cuantos.,Hey… they say you've flattened a few.,Dis donc… il paraît que tu en as aplati quelques-uns.,Hey… angeblich hast du schon ein paar plattgemacht.
+VECINO_DUDA_2,Pues igual no eres tan malo.,Maybe you're not so bad after all.,"Finalement, t'es peut-être pas si nul.",Vielleicht bist du doch nicht so schlecht.
+VECINO_DUDA_3,¿Ese no es el chaval del gimnasio?,Isn't that the kid from the gym?,C'est pas le gamin de la salle de boxe ?,Ist das nicht der Junge aus der Boxhalle?
+VECINO_RESPETO_1,"¡Gracias por limpiar el barrio, campeón!","Thanks for cleaning up the quarter, champ!","Merci d'avoir nettoyé le quartier, champion !","Danke, dass du das Viertel aufgeräumt hast, Champ!"
+VECINO_RESPETO_2,"Cuando quieras, te invito a algo.","Any time, drinks are on me.","Quand tu veux, c’est ma tournée.","Wann immer du willst, die Runde geht auf mich."
+VECINO_RESPETO_3,¡Ese es mi vecino!,That's my neighbour!,"C'est mon voisin, ça !",Das ist mein Nachbar!
+FRASE_M01,¿Te has perdido o vienes a perder?,Are you lost or here to lose?,Tu es perdu ou tu viens perdre ?,Hast du dich verlaufen oder willst du verlieren?
+FRASE_M02,Bonitos guantes. Ahora son míos.,Nice gloves. Now they're mine.,"Jolis gants. Maintenant, ils sont à moi.",Schöne Handschuhe. Jetzt gehören sie mir.
+FRASE_M03,Por aquí no se pasa gratis.,Nobody gets through here for free.,Personne ne passe ici gratuitement.,Hier kommt keiner umsonst durch.
+FRASE_M04,El jefe quiere esos guantes.,The boss wants those gloves.,Le chef veut ces gants.,Der Boss will diese Handschuhe.
+FRASE_M05,Tienes cara de caerte de un golpe.,You look like one punch will drop you.,Tu as l’air de tomber au premier coup.,"Du siehst aus, als fällst du beim ersten Schlag um."
+FRASE_M06,¿A ti no te echaron del gimnasio?,Didn't they kick you out of the gym?,On t'a pas viré de la salle de boxe ?,Haben sie dich nicht aus der Boxhalle geworfen?
+FRASE_M07,"Sujétame esto, que acabo rápido.","Hold this for me, I'll be quick.","Tiens-moi ça, j’en ai pour une seconde.","Halt mal kurz, ich bin gleich fertig."
+FRASE_M08,Te doy tres segundos. Tres.,I'll give you three seconds. Three.,Je te donne trois secondes. Trois.,Ich geb dir drei Sekunden. Drei.
+FRASE_M09,Mi abuela pega más que tú.,My grandma hits harder than you.,Ma grand-mère cogne plus fort que toi.,Meine Oma schlägt härter zu als du.
+FRASE_M10,Hoy duermes en la acera.,Tonight you sleep on the pavement.,"Ce soir, tu dors sur le trottoir.",Heute Nacht schläfst du auf dem Gehweg.
+FRASE_M11,"Vete a casa. Bueno, ya no.","Go home. Well, not any more.","Rentre chez toi. Enfin, plus maintenant.","Geh nach Hause. Na ja, jetzt nicht mehr."
+FRASE_M12,¿Solo traes dos puños?,Only two fists?,Seulement deux poings ?,Nur zwei Fäuste?
+FRASE_M13,Esta calle tiene dueño.,This street has an owner.,Cette rue a un propriétaire.,Diese Straße hat einen Besitzer.
+FRASE_M14,"Tranqui, te dejo un diente.","Relax, I'll leave you one tooth.","Tranquille, je te laisse une dent.","Keine Sorge, einen Zahn lass ich dir."
+FRASE_M15,"Venga, que se me enfría la cena.","Come on, my dinner's getting cold.","Allez, mon dîner refroidit.","Los, mein Abendessen wird kalt."
+FRASE_P01,¿Y si lo hablamos?,What if we talk it over?,Et si on en parlait ?,"Wie wär’s, wenn wir drüber reden?"
+FRASE_P02,Aviso: he dado casi una clase.,Warning: I've had almost one lesson.,Attention : j'ai presque pris un cours.,Achtung: Ich hatte fast eine Stunde.
+FRASE_P03,"En la cara no, por favor.","Not the face, please.","Pas le visage, s’il vous plaît.","Nicht ins Gesicht, bitte."
+FRASE_P04,"Vale, pero flojito.","Fine, but go easy.","D'accord, mais doucement.","Na gut, aber sanft."
+FRASE_P05,Hoy me he levantado con ganas.,I woke up raring to go today.,"Aujourd'hui, je me suis levé en forme.",Heute bin ich voll in Form aufgewacht.
+FRASE_P06,¿Otra vez? Qué pereza.,Again? What a drag.,Encore ? Quelle barbe.,Schon wieder? Wie öde.
+FRASE_P07,Poneos en fila.,Line up.,Faites la queue.,Stellt euch an.
+FRASE_P08,Los guantes tienen hambre.,The gloves are hungry.,Les gants ont faim.,Die Handschuhe haben Hunger.
+FRASE_P09,No aviso dos veces.,I won't warn you twice.,Je ne préviendrai pas deux fois.,Ich warne nicht zweimal.
+FRASE_P10,Ya no me duele nada.,Nothing hurts any more.,Plus rien ne me fait mal.,Mir tut nichts mehr weh.
+MENU_TITULO,GUANTAZOS,GUANTAZOS,GUANTAZOS,GUANTAZOS
+MENU_NUEVA,Nueva partida,New game,Nouvelle partie,Neues Spiel
+MENU_CONTINUAR,Continuar,Continue,Continuer,Fortsetzen
+MENU_SALIR,Salir,Quit,Quitter,Beenden
+MENU_PIE,Clic para elegir · Esc para volver,Click to choose · Esc to go back,Clic pour choisir · Échap pour revenir,Klick zum Auswählen · Esc für zurück
+NUEVA_TITULO,NUEVA PARTIDA,NEW GAME,NOUVELLE PARTIE,NEUES SPIEL
+NUEVA_NOMBRE,Tu nombre,Your name,Ton nom,Dein Name
+NUEVA_NOMBRE_DEFECTO,Novato,Rookie,Débutant,Neuling
+NUEVA_SKIN,Tu aspecto,Your look,Ton look,Dein Aussehen
+NUEVA_DIFICULTAD,Dificultad (no se puede cambiar después),Difficulty (can't be changed later),Difficulté (non modifiable ensuite),Schwierigkeit (später nicht änderbar)
+NUEVA_EMPEZAR,Empezar,Start,Commencer,Starten
+NUEVA_SOBRESCRIBIR,Ya hay una partida guardada: se borrará.,There is a saved game: it will be erased.,Il y a une partie sauvegardée : elle sera effacée.,Es gibt einen Spielstand: Er wird gelöscht.
+DIFICULTAD_FACIL,Fácil,Easy,Facile,Leicht
+DIFICULTAD_NORMAL,Normal,Normal,Normal,Normal
+DIFICULTAD_DIFICIL,Difícil,Hard,Difficile,Schwer
+DIFICULTAD_FACIL_DESC,Avisos más largos y menos daño.,Longer warnings and less damage.,Avertissements plus longs et moins de dégâts.,Längere Warnungen und weniger Schaden.
+DIFICULTAD_NORMAL_DESC,Como está pensado el juego.,The game as intended.,Le jeu tel qu’il a été pensé.,"Das Spiel, wie es gedacht ist."
+DIFICULTAD_DIFICIL_DESC,Avisos más cortos y más daño.,Shorter warnings and more damage.,Avertissements plus courts et plus de dégâts.,Kürzere Warnungen und mehr Schaden.
+PROLOGO_ENTRENADOR_1,¡Fuera de mi gimnasio! ¡Y no vuelvas!,Get out of my gym! And don't come back!,"Dehors, hors de ma salle ! Et ne reviens pas !",Raus aus meiner Halle! Und komm nicht wieder!
+PROLOGO_ENTRENADOR_2,¡Y llévate tus trastos!,And take your junk with you!,Et emporte ta camelote !,Und nimm deinen Kram mit!
+PROLOGO_GUANTES,Esos no son tus guantes... son los del campeón.,Those aren't your gloves... they're the champion's.,Ces gants ne sont pas à toi… ce sont ceux du champion.,Das sind nicht deine Handschuhe… es sind die des Champions.
+PROLOGO_A_CASA,"Vuelve a casa. %s para andar, ratón para mirar.","Head home. %s to walk, mouse to look around.","Rentre chez toi. %s pour marcher, la souris pour regarder.","Geh nach Hause. %s zum Gehen, Maus zum Umsehen."
+PROLOGO_PANDILLA,Uy. Esa pandilla viene a por ti.,Uh-oh. That gang is coming for you.,Aïe. Cette bande vient pour toi.,Oh oh. Die Bande ist hinter dir her.
+PROLOGO_PONERSE,Te pones los guantes del campeón.,You put on the champion's gloves.,Tu enfiles les gants du champion.,Du ziehst die Handschuhe des Champions an.
+TUTORIAL_PEGAR,Pega con %s (puño izquierdo) y %s (puño derecho).,Punch with %s (left fist) and %s (right fist).,Frappe avec %s (poing gauche) et %s (poing droit).,Schlag mit %s (linke Faust) und %s (rechte Faust).
+TUTORIAL_ENERGIA,Cada puñetazo gasta energía (barra amarilla). Si te quedas sin ella no puedes pegar: deja de pegar un momento y se recarga.,Every punch uses energy (yellow bar). Run out and you can't punch: stop for a moment and it refills.,"Chaque coup dépense de l’énergie (barre jaune). Sans énergie, tu ne peux plus frapper : arrête-toi un instant et elle se recharge.","Jeder Schlag kostet Energie (gelbe Leiste). Ohne Energie kannst du nicht schlagen: halte kurz an, dann lädt sie sich auf."
+TUTORIAL_ESQUIVAR,¡Va a pegarte! Mantén %s para la cámara lenta y pulsa la tecla que te indica la flecha para esquivar.,He's about to hit you! Hold %s for slow motion and press the key the arrow shows to dodge.,Il va te frapper ! Maintiens %s pour le ralenti et appuie sur la touche indiquée par la flèche pour esquiver.,"Gleich schlägt er zu! Halte %s für Zeitlupe gedrückt und drück die Taste, die der Pfeil zeigt, um auszuweichen."
+TUTORIAL_CONTRAATACAR,"Tras esquivar, tiene la guardia abierta: ¡pega ahora!",After a dodge his guard is open: hit him now!,"Après une esquive, sa garde est ouverte : frappe-le maintenant !",Nach dem Ausweichen ist seine Deckung offen: schlag jetzt zu!
+PROLOGO_OTRA_VEZ,Te has levantado. Inténtalo otra vez.,You got back up. Try again.,Tu t’es relevé. Réessaie.,Du bist wieder aufgestanden. Versuch es nochmal.
+FALLO_SIN_ENERGIA,Sin energía,Out of energy,Plus d'énergie,Keine Energie
+FALLO_SIN_CONCENTRACION,Sin concentración,Out of focus,Plus de concentration,Keine Konzentration
+FALLO_MAL_EJECUTADA,Mal ejecutada: repite la forma de la técnica,Badly done: repeat the technique's shape,Mal fait : refais la forme de la technique,Falsch: wiederhole die Form der Technik
+FALLO_SIN_ALCANCE,Ningún enemigo al alcance,No enemy in reach,Aucun ennemi à portée,Kein Gegner in Reichweite
+FALLO_SIN_GOLPE,No venía ningún golpe,No hit was coming,Aucun coup n’arrivait,Es kam kein Schlag
+FALLO_ESQUIVA_EQUIVOCADA,Esquiva equivocada: mira la flecha,Wrong dodge: watch the arrow,Mauvaise esquive : regarde la flèche,Falsch ausgewichen: achte auf den Pfeil
+FALLO_NO_EQUIPADA,Esa técnica no está equipada (Tab),That technique isn't equipped (Tab),Cette technique n'est pas équipée (Tab),Diese Technik ist nicht ausgerüstet (Tab)
+FALLO_SIN_TECNICAS,Aún no sabes ninguna técnica,You don't know any technique yet,Tu ne connais encore aucune technique,Du kennst noch keine Technik
+FALLO_MANOS_OCUPADAS,Aún estás terminando el golpe,Still finishing your punch,Ton coup n’est pas encore fini,Dein Schlag ist noch nicht fertig
+FALLO_AGARRADO,Te tienen agarrado: suéltate primero,You're being held: break free first,On te tient : libère-toi d’abord,Du wirst festgehalten: befreie dich zuerst
+FALLO_MIRA_ABAJO,Por encima: a este hay que darle mirando hacia abajo,Too high: look down to hit this one,Trop haut : regarde en bas pour toucher celui-là,"Zu hoch: schau nach unten, um ihn zu treffen"
+CAPITULO_2,Capítulo 2,Chapter 2,Chapitre 2,Kapitel 2
+CAPITULO_3,Capítulo 3,Chapter 3,Chapitre 3,Kapitel 3
+BARRIO_OBRAS,Obras,The Building Site,Le Chantier,Die Baustelle
+BARRIO_PLAYA,Playa,The Beach,La Plage,Der Strand
+CAMINO_ABIERTO,¡Se abre el camino!,The way is open!,La voie est libre !,Der Weg ist frei!
+SALIDA_CERRADA,PROHIBIDO EL PASO,NO ENTRY,ACCÈS INTERDIT,KEIN DURCHGANG
+CARTEL_GRUA,CONSTRUCCIONES EL CAPATAZ,FOREMAN CONSTRUCTION,BÂTIMENTS LE CONTREMAÎTRE,BAU VOM VORARBEITER
+CARTEL_CASETA_OBRA,DIRECCIÓN FACULTATIVA,SITE MANAGER,CHEF DE CHANTIER,BAULEITUNG
+PERSONAJE_CASCO,El del Casco,The Hard Hat,Le Casque,Der Bauhelm
+PERSONAJE_CARRETILLA,El de la Carretilla,The Wheelbarrow Guy,Le Gars à la Brouette,Der Schubkarrenmann
+PERSONAJE_MARTILLO,El del Martillo,The Hammer Guy,Le Gars au Marteau,Der Hammermann
+PERSONAJE_TALADRO,El del Taladro,The Driller,Le Perceur,Der Bohrer
+PERSONAJE_SENAL,El de la Señal,The Sign Guy,Le Gars au Panneau,Der Schildermann
+PERSONAJE_CAPATAZ,El capataz,The Foreman,Le Contremaître,Der Vorarbeiter
+PERSONAJE_ALVARO,Don Álvaro de la Viga,Don Álvaro de la Viga,Don Álvaro de la Viga,Don Álvaro de la Viga
+PERSONAJE_SURFISTA,El Surfista,The Surfer,Le Surfeur,Der Surfer
+PERSONAJE_GUIRI,El Guiri,The Sunburnt Tourist,Le Touriste Cramé,Der verbrannte Tourist
+PERSONAJE_PALAS,El de las Palas,The Beach Bat Guy,Le Gars aux Raquettes,Der Strandschläger
+PERSONAJE_HELADOS,El de los Helados,The Ice-Cream Man,Le Marchand de Glaces,Der Eismann
+PERSONAJE_PESCADOR,El Pescador,The Fisherman,Le Pêcheur,Der Fischer
+PERSONAJE_PIRATA,El pirata,The Pirate,Le Pirate,Der Pirat
+PERSONAJE_ENTERRADO,El Enterrado,The Buried One,L'Enterré,Der Eingegrabene
+TECNICA_CLAVO,¡El Clavo!,The Nail!,Le Clou !,Der Nagel!
+TECNICA_LA_OLA,¡La Ola!,The Wave!,La Vague !,Die Welle!
+GUANTES_HORMIGON,Guantes de hormigón,Concrete gloves,Gants de béton,Betonhandschuhe
+GUANTES_DORADO_HORMIGON,Guantes de hormigón dorados,Golden concrete gloves,Gants de béton dorés,Goldene Betonhandschuhe
+GUANTES_GARFIO,Guantes de garfio,Hook gloves,Gants-crochets,Hakenhandschuhe
+GUANTES_DORADO_GARFIO,Guantes de garfio dorados,Golden hook gloves,Gants-crochets dorés,Goldene Hakenhandschuhe
+CARTEL_BARCO,EL GARFIO NEGRO,THE BLACK HOOK,LE CROCHET NOIR,DER SCHWARZE HAKEN
+CARTEL_CHIRINGUITO,CHIRINGUITO,BEACH BAR,PAILLOTE,STRANDBAR
+TUTORIAL_CAEN_OBJETOS,"¡Cuidado arriba! Sal de la sombra roja. Si atraes a un matón dentro, el golpe se lo lleva él.",Watch out above! Step out of the red shadow. Lure a thug into it and he takes the hit.,"Attention, au-dessus ! Sors de l’ombre rouge. Si tu y attires un gros bras, c’est lui qui prend le coup.","Achtung, von oben! Raus aus dem roten Schatten. Lockst du einen Schläger hinein, trifft es ihn."
+TUTORIAL_GRUA,"Rompe la puerta de la grúa. Cuando venga la bola, agáchate con %s.","Break the crane door. When the ball comes, duck with %s.","Casse la porte de la grue. Quand la boule arrive, baisse-toi avec %s.","Zerschlag die Kranführertür. Wenn die Kugel kommt, duck dich mit %s."
+TUTORIAL_CLAVO,"Mantén %s, deja pulsado el clic y arrastra hacia abajo: el Clavo deja al matón clavado en el suelo.","Hold %s, keep the click held and drag down: the Nail pins a thug to the ground.","Maintiens %s, garde le clic enfoncé et glisse vers le bas : le Clou plante le gros bras dans le sol.","Halte %s, halte die Maustaste gedrückt und zieh nach unten: Der Nagel rammt den Schläger in den Boden."
+TUTORIAL_ALVARO,Se limpia el traje cada pocos golpes: ¡ahí está desprotegido!,He keeps cleaning his suit: that's when he's open!,Il nettoie son costume tous les quelques coups : c’est là qu’il est sans défense !,Alle paar Schläge putzt er seinen Anzug: Dann ist er ungeschützt!
+TUTORIAL_ARENA,¡Arena en los ojos! Mueve la cámara de lado a lado para limpiarla.,Sand in your eyes! Shake the camera side to side to clear it.,Du sable dans les yeux ! Bouge la caméra de gauche à droite pour l’enlever.,"Sand in den Augen! Bewege die Kamera hin und her, um ihn loszuwerden."
+TUTORIAL_ARENA_TECLA,¡Arena en los ojos! Pulsa %s para limpiarla.,Sand in your eyes! Press %s to clear it.,Du sable dans les yeux ! Appuie sur %s pour l’enlever.,"Sand in den Augen! Drück %s, um ihn loszuwerden."
+TUTORIAL_LORO,¡El loro! Esquívalo o túmbalo con dos puñetazos si viene de frente.,"The parrot! Dodge it, or knock it down with two punches if it comes head-on.","Le perroquet ! Esquive-le, ou mets-le au tapis avec deux coups s’il arrive de face.","Der Papagei! Weich ihm aus oder hau ihn mit zwei Schlägen um, wenn er von vorn kommt."
+TUTORIAL_GARFIO,¡Te ha enganchado! Prepárate para el cabezazo.,He's hooked you! Get ready for the headbutt.,Il t’a accroché ! Prépare-toi au coup de tête.,Er hat dich am Haken! Mach dich auf den Kopfstoß gefasst.
+TUTORIAL_GUANTES_GARFIO,"Con los guantes de garfio, un puñetazo engancha y acerca al matón, pero la mano tarda en volver.","With the hook gloves a punch hooks and pulls the thug in, but your hand takes a while to come back.","Avec les gants-crochets, un coup accroche le gros bras et le ramène, mais ta main met du temps à revenir.","Mit den Hakenhandschuhen hakt ein Schlag den Schläger ein und zieht ihn heran, aber die Hand braucht, bis sie zurück ist."
+GRUA_PUERTA_ROTA,¡La puerta cede! ¡Sale el capataz!,The door gives way! The foreman steps out!,La porte cède ! Le contremaître sort !,Die Tür gibt nach! Der Vorarbeiter kommt raus!
+PUERTA_GRUA,Puerta de la grúa,Crane door,Porte de la grue,Kranführertür
+OPCION_ARENA_TECLA,Limpiar la arena con una tecla (si agitar marea),Clear sand with a key (if shaking makes you dizzy),Enlever le sable avec une touche (si secouer donne le tournis),Sand per Taste wegwischen (falls Schütteln schwindelig macht)
+ALVARO_LIMPIA,"¡Ay, el traje! Un momentito...","Oh, my suit! Just a moment...","Aïe, mon costume ! Un petit instant…","Ach, mein Anzug! Einen Moment…"
+TUTORIAL_LA_OLA,"Mantén %s, deja pulsado el clic y arrastra a un lado: La Ola aparta a todos hacia ese lado. Cuantos más golpes aciertes antes, más fuerte.","Hold %s, keep the click held and drag sideways: the Wave sweeps everyone that way. The more punches you land first, the stronger it is.","Maintiens %s, garde le clic enfoncé et glisse sur le côté : la Vague pousse tout le monde de ce côté. Plus tu as touché avant, plus elle est forte.","Halte %s, halte die Maustaste gedrückt und zieh zur Seite: Die Welle fegt alle in diese Richtung. Je mehr Treffer du vorher landest, desto stärker."
+GUIRI_GRITA_1,¡AY! ¡Que estoy quemado!,OW! I'm sunburnt!,AÏE ! Je suis brûlé !,AUA! Ich hab Sonnenbrand!
+GUIRI_GRITA_2,¡AAAY! ¡Ahora sí que me enfado!,OWWW! Now I'm angry!,"AÏÏÏE ! Là, je m’énerve !",AUAAA! Jetzt werd ich sauer!
+GUIRI_GRITA_3,¡¡AAAAAAH!!,AAAAARGH!!,AAAAAAH !!,AAAAAAH!!
+MAPA_CIUDAD,La ciudad,The city,La ville,Die Stadt
+MAPA_AYUDA_CIUDAD,Clic en un barrio para verlo de cerca  ·  %s: cerrar,Click a neighbourhood to zoom in  ·  %s: close,Clique sur un quartier pour zoomer  ·  %s : fermer,Klick auf ein Viertel zum Vergrößern  ·  %s: schließen
+MAPA_AYUDA_BARRIO,"Clic derecho, rueda o Esc: volver a la ciudad","Right click, wheel or Esc: back to the city","Clic droit, molette ou Échap : retour à la ville","Rechtsklick, Mausrad oder Esc: zurück zur Stadt"
+MAPA_RESERVADO,"Aquí hay otro barrio, pero aún no se puede llegar.","There's another neighbourhood here, but you can't get there yet.","Il y a un autre quartier ici, mais tu ne peux pas encore y aller.","Hier ist noch ein Viertel, aber du kommst noch nicht hin."
+MAPA_ESTAS_AQUI,Estás aquí,You are here,Tu es ici,Du bist hier
+MAPA_LIBERADO,Liberado,Liberated,Libéré,Befreit
+MAPA_CERRADO,Cerrado: vence al jefe de %s,Closed: beat the boss of %s,"D’abord, bats le chef : %s",Erst den Boss besiegen: %s
+MAPA_SIN_VISITAR,"Abierto, aún sin visitar","Open, not visited yet","Ouvert, pas encore visité","Offen, noch nicht besucht"
+MAPA_QUEDAN,Quedan %d matones,%d thugs left,Encore %d gros bras,Noch %d Schläger
+MAPA_JEFE_ESPERA,El jefe te espera,The boss is waiting,Le chef t’attend,Der Boss wartet
+MAPA_AUN_NO,Aún no has estado aquí.,You haven't been here yet.,Tu n'es pas encore venu ici.,Du warst noch nicht hier.
+MAPA_MATONES,Matones vencidos,Thugs beaten,Gros bras battus,Besiegte Schläger
+MAPA_PELEAS,Peleas ganadas,Fights won,Combats gagnés,Gewonnene Kämpfe
+MAPA_JEFE,Jefe,Boss,Chef,Boss
+MAPA_VENCIDO,vencido,beaten,battu,besiegt
+MAPA_TE_ESPERA,te espera,waiting for you,t’attend,wartet auf dich
+MAPA_GUANTES,Guantes del jefe,Boss's gloves,Gants du chef,Handschuhe des Bosses
+MAPA_POR_CONSEGUIR,por conseguir,not won yet,à gagner,noch nicht geholt
+MAPA_CONSEGUIDOS,conseguidos,won,obtenus,geholt
+MAPA_DORADOS,dorados,gold,dorés,golden
+MAPA_MAESTRO,Maestro,Master,Maître,Meister
+MAPA_TE_ENSENO,te enseñó %s,taught you %s,t’a appris %s,hat dir %s beigebracht
+MAPA_MAESTRO_VISIBLE,Ha salido en el mapa,Now on the map,Apparu sur la carte,Jetzt auf der Karte
+MAPA_MAESTRO_OCULTO,Escondido hasta que liberes el barrio,Hidden until you free the neighbourhood,Caché jusqu’à ce que tu libères le quartier,"Versteckt, bis du das Viertel befreist"
+MAPA_PELIGRO,Peligro,Hazard,Danger,Gefahr
+MAPA_REGLA_CAEN,Caen objetos de las obras,Things fall from the building site,Des objets tombent du chantier,Von der Baustelle fallen Dinge
+MAPA_REGLA_ARENA,Arena en los ojos,Sand in your eyes,Du sable dans les yeux,Sand in den Augen
+MAPA_REGLA_NINGUNA,Ninguno,None,Aucun,Keine
+MAPA_ESCONDITES,Escondites,Hidden spots,Cachettes,Verstecke
+MAPA_EXPLORADO,Calles vistas,Streets seen,Rues vues,Gesehene Straßen
+MAPA_LEYENDA_JEFE,Jefe,Boss,Chef,Boss
+MAPA_LEYENDA_PELEA,Pelea,Fight,Combat,Kampf
+MAPA_LEYENDA_PUESTO,Comida,Food,Nourriture,Essen
+MAPA_LEYENDA_MAESTRO,Maestro,Master,Maître,Meister
+MAPA_LEYENDA_SALIDA,Salida,Exit,Sortie,Ausgang
+MAPA_LEYENDA_GIMNASIO,Gimnasio,Gym,Salle de boxe,Boxhalle
+CAPITULO_4,Capítulo 4,Chapter 4,Chapitre 4,Kapitel 4
+BARRIO_FUTBOLERO,Futbolero,Football Quarter,Le Quartier du Foot,Das Fußballviertel
+CARTEL_VESTUARIO,VESTUARIO ÁRBITROS,REFEREES' ROOM,VESTIAIRE DES ARBITRES,SCHIEDSRICHTERKABINE
+CARTEL_PALCO,PALCO DE HONOR,DIRECTORS' BOX,TRIBUNE D'HONNEUR,EHRENLOGE
+CARTEL_BOCATAS,BOCATAS,SANDWICHES,SANDWICHS,BRÖTCHEN
+PERSONAJE_CABEZAZOS,El Cabezazos,The Header,Le Pro de la Tête,Der Kopfballer
+PERSONAJE_PORTERO,El Portero,The Keeper,Le Gardien,Der Torwart
+PERSONAJE_REGATES,El Regates,The Dribbler,Le Dribbleur,Der Dribbler
+PERSONAJE_TAPON,El Tapón,The Stopper,Le Bouchon,Der Knirps
+PERSONAJE_MISTER,El Entrenador,The Coach,L'Entraîneur,Der Coach
+PERSONAJE_ARBITRO,El árbitro,The Referee,L'Arbitre,Der Schiedsrichter
+PERSONAJE_LINIER,El linier,The Linesman,Le Juge de touche,Der Linienrichter
+PERSONAJE_DON_PALCO,Don Palco,Don Palco,Don Palco,Don Palco
+TECNICA_LA_OVACION,¡La Ovación!,The Ovation!,L'Ovation !,Die Ovation!
+TUTORIAL_LA_OVACION,"Mantén %s, deja pulsado el clic y dibuja una U: La Ovación da un aplauso en la cabeza del rival y lo deja aturdido.","Hold %s, keep the click held and draw a U: the Ovation claps the rival's head and stuns them.","Maintiens %s, garde le clic enfoncé et dessine un U : l’Ovation applaudit sur la tête du rival et l’étourdit.","Halte %s, halte die Maustaste gedrückt und zeichne ein U: Die Ovation klatscht dem Gegner auf den Kopf und betäubt ihn."
+GUANTES_PORTERO,Guantes de portero,Goalkeeper gloves,Gants de gardien,Torwarthandschuhe
+GUANTES_DORADO_PORTERO,Guantes de portero dorados,Golden goalkeeper gloves,Gants de gardien dorés,Goldene Torwarthandschuhe
+TUTORIAL_GUANTES_PORTERO,"Los guantes de portero dan tortazos: pegan más fuerte, pero la mano se queda pegada a la cara un momento.","Goalkeeper gloves slap: they hit harder, but your hand sticks to the face for a moment.","Les gants de gardien donnent des baffes : ils frappent plus fort, mais la main reste collée au visage un instant.","Torwarthandschuhe verteilen Ohrfeigen: Sie treffen härter, aber die Hand klebt kurz am Gesicht."
+MAPA_REGLA_AMAGOS,Amagos: no pulses nada,Feints: don't press anything,Feintes : n'appuie sur rien,Finten: nichts drücken
+TUTORIAL_AMAGO,"¡Un amago! Si el lado parpadea, no pulses nada: el golpe no llega y se queda vendido.","A feint! If the side flickers, don't press anything: the blow never lands and they're left open.","Une feinte ! Si le côté clignote, n'appuie sur rien : le coup n'arrive pas et il reste à découvert.","Eine Finte! Wenn die Seite flackert, drück nichts: Der Schlag kommt nicht und er steht ungedeckt da."
+AMAGO_VENDIDO,¡Vendido!,Caught out!,Découvert !,Erwischt!
+AMAGO_PICASTE,¡Has picado!,You fell for it!,Tu es tombé dans le panneau !,Reingefallen!
+FALLO_AMAGO,Era un amago: no había que pulsar,It was a feint: you shouldn't have pressed,C'était une feinte : il ne fallait pas appuyer,Das war eine Finte: Du hättest nichts drücken sollen
+TARJETA_AMARILLA,¡Amarilla!,Yellow card!,Carton jaune !,Gelbe Karte!
+TARJETA_ROJA,¡Roja!,Red card!,Carton rouge !,Rote Karte!
+TUTORIAL_LINIERES,"Los linieres no se pueden golpear. Cuando suben el banderín, sal de la línea o agáchate con %s.","The linesmen can't be hit. When they raise the flag, get off the line or duck with %s.","On ne peut pas frapper les juges de touche. Quand ils lèvent le drapeau, sors de la ligne ou baisse-toi avec %s.","Die Linienrichter kann man nicht schlagen. Wenn sie die Fahne heben, geh von der Linie oder duck dich mit %s."
+TUTORIAL_TAPON,Al Tapón solo se le da mirando hacia abajo.,You can only hit the Stopper by looking down.,"Le Bouchon, on ne le touche qu’en regardant vers le bas.","Den Knirps triffst du nur, wenn du nach unten schaust."
+LINIER_FUERA_DE_JUEGO,¡Fuera de juego!,Offside!,Hors-jeu !,Abseits!
+CAPITULO_5,Capítulo 5,Chapter 5,Chapitre 5,Kapitel 5
+BARRIO_JUBILADOS,Jubilados,Pensioners' Quarter,Le Quartier des Retraités,Das Rentnerviertel
+CARTEL_COSTURA,ARREGLOS Y COSTURA,ALTERATIONS AND SEWING,RETOUCHES ET COUTURE,ÄNDERUNGEN UND NÄHEREI
+CARTEL_CHURROS,CHURROS,CHURROS,CHURROS,CHURROS
+PERSONAJE_PETANCA,El de la Petanca,The Boules Player,Le Joueur de Pétanque,Der Boulespieler
+PERSONAJE_BASTON,El del Bastón,The One with the Cane,Celui à la Canne,Der mit dem Stock
+PERSONAJE_SILLA,El de la Silla de Ruedas,The Wheelchair One,Celui en Fauteuil Roulant,Der im Rollstuhl
+PERSONAJE_TACATACA,El del Taca-taca,The Walker One,Celui au Déambulateur,Der mit dem Rollator
+PERSONAJE_BOINA,El de la Boina,The Flat Cap,Celui au Béret,Der mit der Baskenmütze
+PERSONAJE_COSTURERA,Doña Puntada,Mrs Stitch,Madame Point,Frau Stich
+PERSONAJE_DONA_PACA,Doña Paca,Mrs Paca,Madame Paca,Frau Paca
+PERSONAJE_DENTADURA,Dentadura,False Teeth,Dentier,Gebiss
+PERSONAJE_MUNECO,Muñeco de lana,Wool doll,Poupée de laine,Wollpuppe
+TECNICA_LLUVIA_DE_CARAMELOS,¡Lluvia de caramelos!,Candy Rain!,Pluie de bonbons !,Bonbonregen!
+TUTORIAL_LLUVIA_DE_CARAMELOS,"Mantén %s, deja pulsado el clic y dibuja una U invertida: lanzas un bolso al cielo y llueven caramelos sobre todos los que tengas cerca. Los que caen al suelo curan un poco.","Hold %s, keep the click held and draw an upside-down U: you throw a handbag into the sky and candy rains on everyone near you. The ones on the ground heal you a little.","Maintiens %s, garde le clic enfoncé et dessine un U à l’envers : tu lances un sac à main vers le ciel et il pleut des bonbons sur tous ceux qui sont près de toi. Ceux qui tombent par terre te soignent un peu.","Halte %s, halte die Maustaste gedrückt und zeichne ein umgedrehtes U: Du wirfst eine Handtasche in den Himmel und es regnet Bonbons auf alle in deiner Nähe. Die auf dem Boden heilen dich ein wenig."
+GUANTES_LANA,Guantes de lana,Wool gloves,Gants de laine,Wollhandschuhe
+GUANTES_DORADO_LANA,Guantes de lana dorados,Golden wool gloves,Gants de laine dorés,Goldene Wollhandschuhe
+TUTORIAL_GUANTES_LANA,"Los guantes de lana pegan menos, pero cada mano se carga por su lado: cada 10 golpes de esa mano, le atas las manos al rival con lana y no puede pegar.","Wool gloves hit softer, but each hand charges on its own: every 10 hits with that hand, you tie the rival's hands with wool and they can't hit.","Les gants de laine frappent moins fort, mais chaque main se charge de son côté : tous les 10 coups de cette main, tu attaches les mains du rival avec de la laine et il ne peut plus frapper.","Wollhandschuhe treffen schwächer, aber jede Hand lädt sich für sich auf: Alle 10 Treffer mit dieser Hand fesselst du die Hände des Gegners mit Wolle und er kann nicht schlagen."
+MAPA_REGLA_DENTADURAS,Dentaduras: mira abajo para pegarles,False teeth: look down to hit them,Dentiers : regarde en bas pour les frapper,"Gebisse: schau nach unten, um sie zu treffen"
+TUTORIAL_DENTADURA,¡Le ha saltado la dentadura! Va a por ti a bocados: mira hacia abajo para pegarle. La pelea no acaba hasta que cae.,Their false teeth popped out! They're coming to bite you: look down to hit them. The fight doesn't end until they fall.,Son dentier a sauté ! Il vient te mordre : regarde vers le bas pour le frapper. Le combat ne finit pas tant qu’il n’est pas tombé.,"Sein Gebiss ist rausgeflogen! Es will dich beißen: schau nach unten, um es zu treffen. Der Kampf endet erst, wenn es fällt."
+TUTORIAL_BOINA,Te han tapado los ojos con una boina: agita la cámara de lado a lado para quitártela.,A flat cap is covering your eyes: shake the camera from side to side to get it off.,On t’a couvert les yeux avec un béret : secoue la caméra de gauche à droite pour l’enlever.,"Eine Baskenmütze verdeckt dir die Augen: Schüttle die Kamera hin und her, um sie loszuwerden."
+TUTORIAL_BOINA_TECLA,Te han tapado los ojos con una boina: pulsa %s o agita la cámara para quitártela.,A flat cap is covering your eyes: press %s or shake the camera to get it off.,On t’a couvert les yeux avec un béret : appuie sur %s ou secoue la caméra pour l’enlever.,"Eine Baskenmütze verdeckt dir die Augen: Drück %s oder schüttle die Kamera, um sie loszuwerden."
+TUTORIAL_COSTURERA,"Mientras teje no se defiende, pero si te acercas te pincha. Esquiva el pinchazo: la aguja se queda clavada y podrás pegarle.","While she knits she can't defend herself, but get close and she'll jab you. Dodge the jab: the needle gets stuck and you can hit her.","Pendant qu’elle tricote, elle ne se défend pas, mais si tu t’approches, elle te pique. Esquive la piqûre : l’aiguille reste plantée et tu pourras la frapper.","Während sie strickt, wehrt sie sich nicht, aber kommst du näher, sticht sie zu. Weich dem Stich aus: Die Nadel bleibt stecken und du kannst zuschlagen."
+COSTURERA_TEJE,¡Otro muñeco!,Another doll!,Encore une poupée !,Noch eine Puppe!
+AGUJA_CLAVADA,¡Se me ha clavado la aguja!,My needle's stuck!,Mon aiguille est coincée !,Meine Nadel steckt fest!
+ATADO_CON_LANA,¡Atado!,Tied up!,Ficelé !,Gefesselt!
+CARAMELO_CURA,+%d %% vida,+%d %% health,+%d %% de vie,+%d %% Leben
+DENTADURA_NAM,¡Ñam!,Chomp!,Miam !,Happs!
+CAPITULO_6,Capítulo 6,Chapter 6,Chapitre 6,Kapitel 6
+BARRIO_CAYETANO,Cayetano,Posh Quarter,Le Quartier Chic,Das Schickimicki-Viertel
+CARTEL_TORILES,TORILES,BULL PENS,TORIL,STIERZWINGER
+CARTEL_COCTEL,CÓCTELES,COCKTAILS,COCKTAILS,COCKTAILS
+CARTEL_CLUB,CLUB DE TENIS,TENNIS CLUB,CLUB DE TENNIS,TENNISCLUB
+PERSONAJE_TENISTA,El Tenista,The Tennis Player,Le Tennisman,Der Tennisspieler
+PERSONAJE_COLETA,La de la Coleta,The Ponytail,La Queue-de-Cheval,Der Pferdeschwanz
+PERSONAJE_ENGOMINADO,El Engominado,The Slick,Le Gominé,Der Gegelte
+PERSONAJE_CHAMPAN,La del Champán,The Bubbly,Le Champagne,Der Schampus
+PERSONAJE_GOLF,El del Golf,The Golfer,Le Golfeur,Der Golfer
+PERSONAJE_TORERO,"Borja Mari, el Niño del Polo","Borja Mari, the Polo Kid","Borja Mari, le fils à papa","Borja Mari, das Söhnchen"
+PERSONAJE_MAYORDOMO,El Mayordomo,The Butler,Le Majordome,Der Butler
+TECNICA_LA_BANDEJA,¡La Bandeja!,The Tray!,Le Plateau !,Das Tablett!
+TUTORIAL_LA_BANDEJA,"Mantén %s, deja pulsado el clic y dibuja un 8: lanzas una bandeja que rebota entre varios rivales y vuelve a tu mano.","Hold %s, keep the click held and draw an 8: you throw a tray that bounces between several rivals and comes back to your hand.","Maintiens %s, garde le clic enfoncé et dessine un 8 : tu lances un plateau qui rebondit entre plusieurs rivaux et revient dans ta main.","Halte %s, halte die Maustaste gedrückt und zeichne eine 8: Du wirfst ein Tablett, das zwischen mehreren Gegnern abprallt und in deine Hand zurückkehrt."
+GUANTES_CUERNOS,Guantes de cuernos,Horn gloves,Gants à cornes,Hörnerhandschuhe
+GUANTES_DORADO_CUERNOS,Guantes de cuernos dorados,Golden horn gloves,Gants à cornes dorés,Goldene Hörnerhandschuhe
+TUTORIAL_GUANTES_CUERNOS,Los guantes de cuernos lanzan a los matones por los aires. A veces el cuerno se queda clavado y esa mano tarda un poco en soltarse.,Horn gloves send thugs flying. Sometimes the horn gets stuck and that hand takes a moment to come free.,Les gants à cornes envoient les gros bras en l’air. Parfois la corne reste plantée et cette main met un moment à se libérer.,"Hörnerhandschuhe schleudern Schläger in die Luft. Manchmal bleibt das Horn stecken und die Hand braucht einen Moment, um freizukommen."
+MAPA_REGLA_BILLETES,Billetes: dale al billete en el aire,Banknotes: hit the note in the air,Billets : frappe le billet en l’air,Geldscheine: triff den Schein in der Luft
+TUTORIAL_BILLETE,"¡Todo se paga! Le han tirado un billete al caído: si llega, se levanta con media vida. Golpea el billete en el aire para que se quede en el suelo.","Money talks! Someone threw a banknote to the fallen thug: if it lands, they get up with half their health. Hit the note in the air to keep them down.","L'argent parle ! Quelqu’un a lancé un billet au gros bras à terre : s’il tombe, il se relève avec la moitié de sa vie. Frappe le billet en l’air pour qu’il reste au sol.","Geld regiert! Jemand hat dem gefallenen Schläger einen Schein zugeworfen: Landet er, steht der mit halbem Leben wieder auf. Triff den Schein in der Luft, damit er liegen bleibt."
+BILLETE_AVISO,¡Toma!,Here!,Tiens !,Hier!
+BILLETE_LEVANTA,¡Pago yo!,My treat!,C'est moi qui invite !,Geht auf mich!
+BILLETE_NO_CON_JEFE,Con el jefe aquí no hay propina,No tips with the boss here,Pas de pourboires devant le chef,"Kein Trinkgeld, wenn der Boss da ist"
+TUTORIAL_TORO,"Cuando Borja Mari saca la capa, el toro embiste por ese lado. Esquiva hacia el otro lado (%s) o sal de la línea roja. Al toro no se le puede pegar.","When Borja Mari brings out the cape, the bull charges from that side. Dodge to the other side (%s) or get off the red line. The bull can't be hit.","Quand Borja Mari sort la cape, le taureau charge de ce côté. Esquive de l’autre côté (%s) ou sors de la ligne rouge. On ne peut pas frapper le taureau.","Wenn Borja Mari das Tuch zieht, stürmt der Stier von dieser Seite. Weich zur anderen Seite aus (%s) oder verlass die rote Linie. Den Stier kann man nicht schlagen."
+TORERO_EH_TORO,"¡Eh, toro!","Hey, bull!","Hé, toro !","He, Stier!"
+ENGOMINADO_PEINA,¡Mi pelo!,My hair!,Ma coiffure !,Meine Frisur!
+CUERNO_CLAVADO,¡Se ha clavado!,It's stuck!,Elle est coincée !,Es steckt fest!
+MAESTRO_FASE_2,"¡Vale, ahora en serio!","Okay, now for real!","Bon, maintenant pour de vrai !","Gut, jetzt im Ernst!"
+MAESTRO_FASE_3,¡Se acabó la clase!,Class is over!,Le cours est fini !,Der Unterricht ist vorbei!
+MAESTRO_GUARDIA_ROTA,¡Guardia rota!,Guard broken!,Garde brisée !,Deckung durchbrochen!
+HUD_GUARDIA,GUARDIA,GUARD,GARDE,DECKUNG
+HUD_FASE,Fase %d/3,Phase %d/3,Phase %d/3,Phase %d/3
+INVENTARIO_AYUDA,Tab cerrar · Clic en un hueco y luego en lo que quieras poner (o arrástralo) · Clic derecho vacía una técnica · Ficha al pasar el ratón,"Tab close · Click a slot, then what you want in it (or drag it) · Right-click empties a technique · Details on hover","Tab fermer · Clique sur un emplacement, puis sur ce que tu veux y mettre (ou fais-le glisser) · Clic droit vide une technique · Détails au survol","Tab schließen · Klick auf einen Platz, dann auf das, was hinein soll (oder zieh es) · Rechtsklick leert eine Technik · Details beim Drüberfahren"
+INVENTARIO_APRENDIDAS,Aprendidas,Learned,Apprises,Gelernt
+INVENTARIO_COSTE,coste %d de energía,costs %d energy,coûte %d d’énergie,kostet %d Energie
+INV_DANO,daño ×%s,damage ×%s,dégâts ×%s,Schaden ×%s
+INV_EQUILIBRADOS,equilibrados,balanced,équilibrés,ausgewogen
+INV_LENTOS,golpe lento,slow punch,coup lent,langsamer Schlag
+INV_RECARGA,tardan en recargar,slow to reload,longs à recharger,laden langsam
+INV_SE_ROMPEN,se rompen,they break,ils se cassent,sie zerbrechen
+INV_ATAN,atan al rival,tie up the rival,ligotent le rival,fesseln den Gegner
+INV_ENGANCHAN,enganchan de lejos,hook from afar,accrochent de loin,haken aus der Ferne
+INV_TORTAZOS,tortazos con la mano abierta,open-hand slaps,baffes main ouverte,Ohrfeigen
+INV_CUERNOS,lanzan por los aires,toss into the air,envoient en l’air,schleudern hoch
+INV_RECORD,récord %d,record %d,record %d,Rekord %d
+INV_CURA,cura %d%%,heals %d%%,soigne %d%%,heilt %d%%
+MAESTRO_VENCIDO,¡Maestro vencido!,Master defeated!,Maître vaincu !,Meister besiegt!
+CAPITULO_8,Capítulo 8,Chapter 8,Chapitre 8,Kapitel 8
+BARRIO_SUPERHEROES,Superhéroes,Superheroes,Super-héros,Superhelden
+CARTEL_CUARTEL,EL CUARTEL,THE LAIR,LE REPAIRE,DAS HAUPTQUARTIER
+CARTEL_IMPRENTA,IMPRENTA,PRINT SHOP,IMPRIMERIE,DRUCKEREI
+CARTEL_PERRITOS,PERRITOS,HOT DOGS,HOT-DOGS,HOTDOGS
+PERSONAJE_RAYAS,El del traje de rayas,The striped suit,Le costume rayé,Der Gestreifte
+PERSONAJE_VERDE,El grandote verde,The big green one,Le grand vert,Der große Grüne
+PERSONAJE_CAPA,El de la capa,The caped one,Celui à la cape,Der mit dem Umhang
+PERSONAJE_PASAMONTANAS,El del pasamontañas,The balaclava,La cagoule,Die Sturmhaube
+PERSONAJE_PASAMONTANAS_ROJO,El del pasamontañas rojo,The red balaclava,La cagoule rouge,Die rote Sturmhaube
+PERSONAJE_MORADO,El gigante morado,The purple giant,Le géant violet,Der violette Riese
+PERSONAJE_CALVO,El calvo de la silla,The bald man in the wheelchair,Le chauve en fauteuil roulant,Der Glatzkopf im Rollstuhl
+TECNICA_PUNO_AL_SUELO,¡Puño al suelo!,Ground Punch!,Poing au sol !,Bodenfaust!
+TUTORIAL_PUNO_AL_SUELO,"Mantén %s, deja pulsado el clic y dibuja un zigzag: das un puñetazo al suelo y salen piedras hacia delante, hasta 6 m.","Hold %s, keep the click held and draw a zigzag: you punch the ground and stones fly forward, up to 6 m.","Maintiens %s, garde le clic enfoncé et dessine un zigzag : tu frappes le sol et des pierres partent devant toi, jusqu’à 6 m.","Halte %s, halte die Maustaste gedrückt und zeichne ein Zickzack: Du schlägst auf den Boden und Steine fliegen nach vorn, bis zu 6 m."
+GUANTES_TRUENO,Guantes martillo,Hammer gloves,Gants-marteaux,Hammerhandschuhe
+GUANTES_DORADO_TRUENO,Guantes martillo dorados,Golden hammer gloves,Gants-marteaux dorés,Goldene Hammerhandschuhe
+TUTORIAL_GUANTES_TRUENO,"El guante es un martillo: al pegar sale volando hasta 8 m y vuelve, y hace daño a la ida y a la vuelta. Hasta que vuelve, esa mano está vacía.","The glove is a hammer: when you punch it flies up to 8 m and comes back, hitting on the way out and on the way back. Until it returns, that hand is empty.","Le gant est un marteau : quand tu frappes, il vole jusqu’à 8 m et revient, en touchant à l’aller et au retour. Tant qu’il n’est pas revenu, cette main est vide.","Der Handschuh ist ein Hammer: Beim Schlag fliegt er bis zu 8 m weit und kommt zurück, trifft hin und zurück. Bis er zurück ist, ist die Hand leer."
+INV_TRUENO,vuelan y vuelven (8 m),fly out and back (8 m),aller-retour (8 m),hin und zurück (8 m)
+MAPA_REGLA_ATERRIZAJES,Caen del cielo: apártate de la sombra,They drop from the sky: step out of the shadow,Ils tombent du ciel : sors de l’ombre,Sie fallen vom Himmel: raus aus dem Schatten
+TUTORIAL_ATERRIZAJE,¡Silbido! Alguien cae del cielo: sal de la sombra antes de que aterrice. Al caer se queda un momento con la rodilla en el suelo: un golpe y lo tumbas.,Whistle! Someone is dropping from the sky: get out of the shadow before they land. They stay down on one knee for a moment: one hit knocks them out.,Sifflement ! Quelqu’un tombe du ciel : sors de l’ombre avant qu’il atterrisse. Il reste un genou à terre un instant : un coup suffit à le mettre K.-O.,"Pfeifen! Jemand fällt vom Himmel: raus aus dem Schatten, bevor er landet. Er bleibt kurz auf einem Knie: Ein Schlag schickt ihn K.o."
+ATERRIZAJE_TUMBADO,¡Al suelo!,Down you go!,Au tapis !,Ab auf die Matte!
+ARMADURA_ROTA,¡Pieza rota!,Armor piece broken!,Pièce d'armure brisée !,Rüstungsteil zerbrochen!
+ARMADURA_PARA,¡Armadura!,Armor!,Armure !,Rüstung!
+CAPITULO_10,Capítulo 10,Chapter 10,Chapitre 10,Kapitel 10
+BARRIO_FANTASMA,Fantasma,Ghost Quarter,Le Quartier Fantôme,Das Geisterviertel
+CARTEL_CASA_ENCANTADA,LA CASA ENCANTADA,THE HAUNTED HOUSE,LA MAISON HANTÉE,DAS SPUKHAUS
+CARTEL_VELAS,VELAS Y CIRIOS,CANDLES,BOUGIES,KERZEN
+CARTEL_BUNUELOS,BUÑUELOS,FRITTERS,BEIGNETS,KRAPFEN
+PERSONAJE_SIN_CABEZA,El Sin Cabeza,The Headless One,Le Sans-Tête,Der Kopflose
+PERSONAJE_VECINA,La Vecina del Quinto,The Fifth-Floor Neighbour,La Voisine du Cinquième,Die Nachbarin aus dem Fünften
+PERSONAJE_ASCENSOR,El del Ascensor,The Lift Ghost,Le Fantôme de l'Ascenseur,Der Aufzuggeist
+PERSONAJE_ARMADURA_VACIA,La Armadura Vacía,The Empty Armour,L'Armure Vide,Die leere Rüstung
+PERSONAJE_FORZUDO,El Fantasma Forzudo,The Strongman Ghost,Le Fantôme Hercule,Der Kraftprotz-Geist
+PERSONAJE_CASA,La Casa Encantada,The Haunted House,La Maison Hantée,Das Spukhaus
+PERSONAJE_MEDIUM,La Médium,The Medium,La Médium,Das Medium
+MAPA_REGLA_TRANSPARENTES,Fantasmas: solo se les pega cuando están sólidos,Ghosts: you can only hit them while solid,Fantômes : on ne les touche que quand ils sont solides,"Geister: nur treffbar, wenn sie fest sind"
+TUTORIAL_TRANSPARENTES,"Los fantasmas son transparentes a ratos: los golpes los atraviesan. Se vuelven sólidos al atacar y siguen sólidos un momento después: ¡ahí, pégales!",Ghosts are see-through at times: punches go right through them. They turn solid when they attack and stay solid for a moment after: that's when you hit them!,Les fantômes sont parfois transparents : les coups les traversent. Ils deviennent solides quand ils attaquent et le restent un instant après : c’est le moment de frapper !,"Geister sind manchmal durchsichtig: Schläge gehen durch sie hindurch. Wenn sie angreifen, werden sie fest und bleiben es kurz danach: Dann zuschlagen!"
+FALLO_ATRAVIESA,¡Lo atraviesas!,Right through!,Ça traverse !,Geht durch!
+VECINA_SILENCIO,¡SILENCIOOO!,QUIIIET!,SILEEENCE !,RUUUHE!
+ARMADURA_NADIE,¡No hay nadie!,Nobody home!,Il n'y a personne !,Keiner zu Hause!
+TECNICA_POSESION,¡Posesión!,Possession!,Possession !,Besessenheit!
+TUTORIAL_POSESION,"Mantén %s, deja pulsado el clic y dibuja una estrella de cinco puntas con su círculo, de un trazo (mientras la dibujas la concentración baja a la mitad): el rival que tengas delante pelea a tu favor 5 s. A la Médium solo la deja quieta 2 s. La Casa no se deja.","Hold %s, keep the click held and draw a five-pointed star with its circle in one stroke (concentration drains at half speed while you draw): the rival in front of you fights on your side for 5 s. The Medium only freezes for 2 s. The House won't let you.","Maintiens %s, garde le clic enfoncé et dessine une étoile à cinq branches avec son cercle d’un seul trait (la concentration baisse deux fois moins vite pendant le dessin) : le rival en face se bat de ton côté pendant 5 s. La Médium ne se fige que 2 s. La Maison ne se laisse pas faire.","Halte %s, halte die Maustaste gedrückt und zeichne in einem Zug einen fünfzackigen Stern mit Kreis (beim Zeichnen sinkt die Konzentration halb so schnell): Der Gegner vor dir kämpft 5 s auf deiner Seite. Das Medium erstarrt nur 2 s. Das Haus lässt es nicht zu."
+POSESION_UUUH,¡Uuuuuh!,Woooooo!,Hououuuuu !,Huuuuuuh!
+POSESION_QUE_HACES,¡¿Pero qué haces?!,What are you doing?!,Qu’est-ce que tu fais ?!,Was machst du da?!
+POSESION_VUELTA,¿Eh? ¿Qué ha pasado?,Huh? What happened?,Hein ? Que s’est-il passé ?,Hä? Was war los?
+FALLO_NO_POSEIBLE,La Casa no se deja poseer,The House can't be possessed,La Maison ne peut pas être possédée,Das Haus lässt sich nicht besetzen
+TUTORIAL_CASA,"La Casa ataca con puertas y lámparas: si una puerta tiembla o ves una sombra en el suelo, apártate (o esquiva con la tecla). Pégale a cualquier cosa: paredes, puertas y lámparas caídas.","The House attacks with doors and lamps: if a door shakes or you see a shadow on the floor, move away (or dodge with the key). Hit anything: walls, doors and fallen lamps.","La Maison attaque avec des portes et des lampes : si une porte tremble ou si tu vois une ombre au sol, éloigne-toi (ou esquive avec la touche). Frappe tout : murs, portes et lampes tombées.","Das Haus greift mit Türen und Lampen an: Wackelt eine Tür oder siehst du einen Schatten am Boden, geh weg (oder weich per Taste aus). Schlag auf alles: Wände, Türen und gefallene Lampen."
+CASA_VENCIDA,¡La Casa se rinde!,The House gives up!,La Maison abandonne !,Das Haus gibt auf!
+GUANTES_CADENAS,Guantes de cadenas,Chain gloves,Gants à chaînes,Kettenhandschuhe
+GUANTES_DORADO_CADENAS,Guantes de cadenas dorados,Golden chain gloves,Gants à chaînes dorés,Goldene Kettenhandschuhe
+TUTORIAL_GUANTES_CADENAS,"Con los guantes de cadenas el puño sale atado a su cadena y llega hasta 4 m, y pega más fuerte, pero cada golpe va a la mitad de velocidad.","With the chain gloves your fist flies out on its chain and reaches up to 4 m, and hits harder, but every punch is half as fast.","Avec les gants à chaînes, ton poing part au bout de sa chaîne, atteint jusqu’à 4 m et frappe plus fort, mais chaque coup est deux fois plus lent.","Mit den Kettenhandschuhen fliegt deine Faust an der Kette bis zu 4 m weit und trifft härter, aber jeder Schlag ist halb so schnell."
+INV_CADENAS,llegan lejos (4 m),long reach (4 m),longue portée (4 m),große Reichweite (4 m)
+AVISO_MAYUS,"Si Windows te pregunta por las «teclas especiales» al pulsar Mayús muchas veces, di que no. También puedes cambiar la tecla de la cámara lenta en Opciones.","If Windows asks about «Sticky Keys» when you press Shift many times, say no. You can also change the slow-motion key in Options.","Si Windows te parle des « touches rémanentes » quand tu appuies plusieurs fois sur Maj, réponds non. Tu peux aussi changer la touche du ralenti dans les Options.","Wenn Windows beim mehrfachen Drücken von Umschalt nach «Einrastfunktion» fragt, sag nein. Du kannst die Zeitlupentaste auch in den Optionen ändern."
+TACTIL_IZQ,IZQ,LEFT,GAUCHE,LINKS
+TACTIL_DER,DER,RIGHT,DROIT,RECHTS
+TACTIL_CONCENTRAR,LENTO,SLOW,RALENTI,LANGSAM
+TACTIL_COMER,COMER,EAT,MANGER,ESSEN
+TACTIL_USAR,USAR,USE,UTILISER,NUTZEN
+TACTIL_MOCHILA,MOCH.,BAG,SAC,TASCHE
+TACTIL_MAPA,MAPA,MAP,CARTE,KARTE
+TACTIL_PAUSA,Pausa,Pause,Pause,Pause
+TACTIL_AGITAR,agitar la cámara,shake the camera,secouer la caméra,Kamera schütteln
+TACTIL_JOYSTICK,el joystick (pulgar izquierdo),the joystick (left thumb),le joystick (pouce gauche),den Joystick (linker Daumen)
+TUTORIAL_AGARRE_TACTIL,¡Te ha agarrado! Alterna los botones IZQ y DER para soltarte.,You've been grabbed! Alternate the LEFT and RIGHT buttons to break free.,On t’a attrapé ! Alterne les boutons GAUCHE et DROIT pour te libérer.,"Du wirst festgehalten! Drück abwechselnd LINKS und RECHTS, um dich zu befreien."
+PRESENTACION_PELEAR_TACTIL,TOCA UN PUÑO PARA PELEAR,TAP A FIST TO FIGHT,TOUCHE UN POING POUR TE BATTRE,TIPP AUF EINE FAUST ZUM KÄMPFEN
+TUTORIAL_PEGAR_TACTIL,Pega con los botones %s (puño izquierdo) y %s (puño derecho).,Punch with the %s (left fist) and %s (right fist) buttons.,Frappe avec les boutons %s (poing gauche) et %s (poing droit).,Schlag mit den Tasten %s (linke Faust) und %s (rechte Faust).
+TUTORIAL_ESQUIVAR_TACTIL,¡Va a pegarte! Toca %s para la cámara lenta y desliza el pulgar izquierdo hacia donde marca la flecha para esquivar.,He's about to hit you! Tap %s for slow motion and swipe your left thumb the way the arrow points to dodge.,Il va te frapper ! Touche %s pour le ralenti et glisse le pouce gauche dans le sens de la flèche pour esquiver.,"Gleich schlägt er zu! Tipp auf %s für Zeitlupe und wisch mit dem linken Daumen in Pfeilrichtung, um auszuweichen."
+TUTORIAL_TECNICAS_TACTIL,"En una pelea, toca %s y arrastra el dedo derecho hacia arriba; al soltar sale el Gancho al cielo. Gasta energía.","In a fight, tap %s and drag your right finger upwards; let go to throw the Uppercut to the Sky. It costs energy.","En combat, touche %s et glisse le doigt droit vers le haut ; relâche pour lancer l’Uppercut vers le ciel. Ça coûte de l’énergie.",Tipp im Kampf auf %s und zieh den rechten Finger nach oben; lass los für den Aufwärtshaken in den Himmel. Kostet Energie.
+TUTORIAL_CLAVO_TACTIL,Toca %s y arrastra el dedo derecho hacia abajo: el Clavo deja al matón clavado en el suelo.,Tap %s and drag your right finger down: the Nail pins a thug to the ground.,Touche %s et glisse le doigt droit vers le bas : le Clou plante le gros bras dans le sol.,Tipp auf %s und zieh den rechten Finger nach unten: Der Nagel rammt den Schläger in den Boden.
+TUTORIAL_LA_OLA_TACTIL,"Toca %s y arrastra el dedo derecho a un lado: La Ola aparta a todos hacia ese lado. Cuantos más golpes aciertes antes, más fuerte.","Tap %s and drag your right finger sideways: the Wave sweeps everyone that way. The more punches you land first, the stronger it is.","Touche %s et glisse le doigt droit sur le côté : la Vague pousse tout le monde de ce côté. Plus tu as touché avant, plus elle est forte.","Tipp auf %s und zieh den rechten Finger zur Seite: Die Welle fegt alle in diese Richtung. Je mehr Treffer du vorher landest, desto stärker."
+TUTORIAL_LA_OVACION_TACTIL,Toca %s y dibuja una U con el dedo derecho: La Ovación da un aplauso en la cabeza del rival y lo deja aturdido.,Tap %s and draw a U with your right finger: the Ovation claps the rival's head and stuns them.,Touche %s et dessine un U avec le doigt droit : l’Ovation applaudit sur la tête du rival et l’étourdit.,Tipp auf %s und zeichne mit dem rechten Finger ein U: Die Ovation klatscht dem Gegner auf den Kopf und betäubt ihn.
+TUTORIAL_LLUVIA_DE_CARAMELOS_TACTIL,Toca %s y dibuja una U invertida con el dedo derecho: lanzas un bolso al cielo y llueven caramelos sobre todos los que tengas cerca. Los que caen al suelo curan un poco.,Tap %s and draw an upside-down U with your right finger: you throw a handbag into the sky and candy rains on everyone near you. The ones on the ground heal you a little.,Touche %s et dessine un U à l’envers avec le doigt droit : tu lances un sac à main vers le ciel et il pleut des bonbons sur tous ceux qui sont près de toi. Ceux qui tombent par terre te soignent un peu.,Tipp auf %s und zeichne mit dem rechten Finger ein umgedrehtes U: Du wirfst eine Handtasche in den Himmel und es regnet Bonbons auf alle in deiner Nähe. Die auf dem Boden heilen dich ein wenig.
+TUTORIAL_LA_BANDEJA_TACTIL,Toca %s y dibuja un 8 con el dedo derecho: lanzas una bandeja que rebota entre varios rivales y vuelve a tu mano.,Tap %s and draw an 8 with your right finger: you throw a tray that bounces between several rivals and comes back to your hand.,Touche %s et dessine un 8 avec le doigt droit : tu lances un plateau qui rebondit entre plusieurs rivaux et revient dans ta main.,"Tipp auf %s und zeichne mit dem rechten Finger eine 8: Du wirfst ein Tablett, das zwischen mehreren Gegnern abprallt und zurückkehrt."
+TUTORIAL_PUNO_AL_SUELO_TACTIL,"Toca %s y dibuja un zigzag con el dedo derecho: das un puñetazo al suelo y salen piedras hacia delante, hasta 6 m.","Tap %s and draw a zigzag with your right finger: you punch the ground and stones fly forward, up to 6 m.","Touche %s et dessine un zigzag avec le doigt droit : tu frappes le sol et des pierres partent devant toi, jusqu’à 6 m.","Tipp auf %s und zeichne mit dem rechten Finger ein Zickzack: Du schlägst auf den Boden und Steine fliegen nach vorn, bis zu 6 m."
+MAPA_AYUDA_CIUDAD_TACTIL,Toca un barrio para verlo de cerca  ·  X: cerrar,Tap a neighbourhood to zoom in  ·  X: close,Touche un quartier pour zoomer  ·  X : fermer,Tipp auf ein Viertel zum Vergrößern  ·  X: schließen
+MAPA_AYUDA_BARRIO_TACTIL,X: volver a la ciudad,X: back to the city,X : retour à la ville,X: zurück zur Stadt
+INVENTARIO_AYUDA_TACTIL,X cerrar · Toca un hueco y luego lo que quieras poner (o arrástralo),X close · Tap a slot and then what you want to put in it (or drag it),X fermer · Touche un emplacement puis ce que tu veux y mettre (ou fais-le glisser),"X schließen · Tipp auf einen Platz und dann auf das, was hinein soll (oder zieh es)"
+TUTORIAL_POSESION_TACTIL,"Toca %s y dibuja con el dedo derecho una estrella de cinco puntas con su círculo, de un trazo (mientras la dibujas la concentración baja a la mitad): el rival que tengas delante pelea a tu favor 5 s. A la Médium solo la deja quieta 2 s. La Casa no se deja.",Tap %s and draw with your right finger a five-pointed star with its circle in one stroke (concentration drains at half speed while you draw): the rival in front of you fights on your side for 5 s. The Medium only freezes for 2 s. The House won't let you.,Touche %s et dessine avec le doigt droit une étoile à cinq branches avec son cercle d’un seul trait (la concentration baisse deux fois moins vite pendant le dessin) : le rival en face se bat de ton côté pendant 5 s. La Médium ne se fige que 2 s. La Maison ne se laisse pas faire.,Tipp auf %s und zeichne mit dem rechten Finger in einem Zug einen fünfzackigen Stern mit Kreis (beim Zeichnen sinkt die Konzentration halb so schnell): Der Gegner vor dir kämpft 5 s auf deiner Seite. Das Medium erstarrt nur 2 s. Das Haus lässt es nicht zu.
+PROLOGO_A_CASA_TACTIL,Vuelve a casa. Usa %s para andar y arrastra el dedo derecho para mirar.,Head home. Use %s to walk and drag your right finger to look around.,Rentre chez toi. Utilise %s pour marcher et glisse le doigt droit pour regarder.,"Geh nach Hause. Mit %s gehst du, mit dem rechten Finger schaust du dich um."
+TELEFONO_ENTRENADOR,Entrenador,Coach,Entraîneur,Trainer
+MSG_INICIO,"Chaval, soy tu entrenador. Me pasé al echarte, perdóname. Te he marcado en el mapa a unos que se lo merecen. Tú puedes, mi vida.","Kid, it's your coach. I went too far kicking you out, forgive me. I've marked some people on the map who deserve it. You can do it, sweetheart.","Petit, c’est ton entraîneur. J’ai été trop dur en te mettant dehors, pardonne-moi. J’ai marqué sur la carte des gens qui le méritent. Tu peux le faire, mon chou.","Kleiner, hier ist dein Trainer. Es war zu viel, dich rauszuwerfen, verzeih mir. Ich hab dir auf der Karte Leute markiert, die es verdienen. Du schaffst das, Schätzchen."
+MSG_TRAS_BORRACHOS,"¡Qué orgulloso estoy de ti! Ahora las Obras. Ponte algo en la cabeza, que me preocupas. Un abrazo enorme.","I'm so proud of you! Now the Building Site. Wear something on your head, I worry about you. A huge hug.","Je suis si fier de toi ! Maintenant, le Chantier. Mets quelque chose sur la tête, je m’inquiète pour toi. Un énorme câlin.","Ich bin so stolz auf dich! Jetzt die Baustelle. Setz dir was auf den Kopf, ich mach mir Sorgen. Eine dicke Umarmung."
+MSG_TRAS_OBRAS,"Has nacido para esto, campeón. Te espera la Playa. Ponte crema, que eres de piel fina. Te quiero un montón.","You were born for this, champ. The Beach is waiting. Wear sunscreen, you've got delicate skin. Love you loads.","Tu es né pour ça, champion. La Plage t’attend. Mets de la crème solaire, tu as la peau fragile. Je t’adore.","Du bist dafür geboren, Champ. Der Strand wartet. Creme dich ein, du hast empfindliche Haut. Hab dich ganz doll lieb."
+MSG_TRAS_PLAYA,"Ese derechazo me ha hecho llorar. De verdad. Ahora el barrio Futbolero. Yo te animo desde aquí, siempre.","That right hook made me cry. Really. Now the Football Quarter. I'm cheering for you from here, always.","Ce crochet du droit m’a fait pleurer. Vraiment. Maintenant, le Quartier du Foot. Je t’encourage d’ici, toujours.","Dieser rechte Haken hat mich zum Weinen gebracht. Wirklich. Jetzt das Fußballviertel. Ich feuere dich von hier an, immer."
+MSG_TRAS_FUTBOLERO,"Sueño contigo cada noche. Entrenándote, digo. Toca Jubilados: respeta a los mayores, pero poquito.","I dream about you every night. Training you, I mean. Next, the Pensioners: respect your elders, but only a bit.","Je rêve de toi toutes les nuits. De t’entraîner, je veux dire. Ensuite, les Retraités : respecte tes aînés, mais juste un peu.","Ich träume jede Nacht von dir. Vom Trainieren, meine ich. Als Nächstes die Rentner: Respekt vor dem Alter, aber nur ein bisschen."
+MSG_TRAS_JUBILADOS,Qué bien te veo. Muy bien. Te veo muy bien. Ahora Cayetano: allí tienen de todo. Tú no te cortes.,You're looking good. Really good. I can see you really well. Now the Posh Quarter: they have everything. Don't hold back.,"Tu as l’air en forme. Très en forme. Je te vois très bien. Maintenant, le Quartier Chic : ils ont tout. Ne te retiens pas.",Du siehst gut aus. Richtig gut. Ich sehe dich ganz deutlich. Jetzt das Schickimicki-Viertel: Die haben alles. Halt dich nicht zurück.
+MSG_TRAS_CAYETANO,Dicen que el barrio de al lado está encantado. Tú tranquilo: yo siempre te estoy mirando. Siempre.,They say the next quarter is haunted. Don't worry: I'm always watching you. Always.,On dit que le prochain quartier est hanté. Ne t’inquiète pas : je te surveille toujours. Toujours.,"Man sagt, im nächsten Viertel spukt es. Keine Sorge: Ich behalte dich immer im Auge. Immer."
+MSG_TRAS_FANTASMA,Mi héroe. Literal: ahora vuelve por Cayetano y ve a Superhéroes. Ya casi estás. Ya casi.,My hero. Literally: go back through the Posh Quarter to the Superheroes. You're almost there. Almost.,Mon héros. Au sens propre : repasse par le Quartier Chic pour aller chez les Super-héros. Tu y es presque. Presque.,Mein Held. Wortwörtlich: Geh durchs Schickimicki-Viertel zu den Superhelden. Du hast es fast geschafft. Fast.
+MSG_TRAS_SUPERHEROES,"Último barrio, mi niño. Ven al centro de la ciudad, que te tengo una sorpresa. Te estoy esperando.","Last quarter, my boy. Come to the centre of the city, I've got a surprise for you. I'm waiting.","Dernier quartier, mon grand. Viens au centre de la ville, j’ai une surprise pour toi. Je t’attends.","Letztes Viertel, mein Junge. Komm ins Stadtzentrum, ich hab eine Überraschung für dich. Ich warte."
+MSG_LLEGADA_RICO,Ya estás aquí. Tráemelos.,You're here. Bring them to me.,Tu es là. Apporte-les-moi.,Du bist da. Bring sie mir.
+REGLA_ENTRAR_PEGAN_SIN_RITMO,"Regla del barrio: los borrachos pegan sin ritmo. No esperes el compás, fíjate en la flecha.","Quarter rule: the drunks punch with no rhythm. Don't wait for a beat, watch the arrow.","Règle du quartier : les ivrognes frappent sans rythme. N’attends pas de cadence, regarde la flèche.","Regel des Viertels: Die Säufer schlagen ohne Rhythmus. Warte auf keinen Takt, achte auf den Pfeil."
+REGLA_ENTRAR_CAEN_OBJETOS,"Regla del barrio: caen cosas de las obras. Si ves una sombra roja en el suelo, apártate.","Quarter rule: things fall from the building site. If you see a red shadow on the ground, move away.","Règle du quartier : des objets tombent du chantier. Si tu vois une ombre rouge au sol, écarte-toi.","Regel des Viertels: Von der Baustelle fallen Dinge. Siehst du einen roten Schatten am Boden, geh weg."
+REGLA_ENTRAR_ARENA_EN_LOS_OJOS,Regla del barrio: te echan arena a los ojos. Agita la cámara de lado a lado para limpiarla.,Quarter rule: they throw sand in your eyes. Shake the camera from side to side to clear it.,Règle du quartier : on te jette du sable dans les yeux. Secoue la caméra de gauche à droite pour l’enlever.,"Regel des Viertels: Man wirft dir Sand in die Augen. Schüttle die Kamera hin und her, um ihn loszuwerden."
+REGLA_ENTRAR_AMAGOS,"Regla del barrio: aquí amagan. Si el aviso parpadea en morado, no pulses nada.","Quarter rule: they feint here. If the warning flashes purple, don't press anything.","Règle du quartier : ici on fait des feintes. Si l’avertissement clignote en violet, n’appuie sur rien.","Regel des Viertels: Hier wird angetäuscht. Blinkt die Warnung violett, drück nichts."
+REGLA_ENTRAR_DENTADURAS,Regla del barrio: a veces el vencido suelta la dentadura y va a por ti. Mira abajo para pegarle.,Quarter rule: sometimes a beaten thug's false teeth come after you. Look down to hit them.,Règle du quartier : parfois le dentier d’un gros bras battu te poursuit. Regarde en bas pour le frapper.,"Regel des Viertels: Manchmal jagt dich das Gebiss eines besiegten Schlägers. Schau nach unten, um es zu treffen."
+REGLA_ENTRAR_BILLETES,"Regla del barrio: todo se paga. Si le lanzan un billete a un caído, dale al billete en el aire.","Quarter rule: money talks. If someone throws a note to a fallen thug, hit the note in mid-air.","Règle du quartier : l’argent parle. Si quelqu’un lance un billet à un gros bras à terre, frappe le billet en l’air.","Regel des Viertels: Geld regiert. Wirft jemand einem gefallenen Schläger einen Schein zu, triff ihn in der Luft."
+REGLA_ENTRAR_TRANSPARENTES,Regla del barrio: son fantasmas. Solo se les puede pegar cuando se vuelven sólidos.,Quarter rule: they're ghosts. You can only hit them while they're solid.,Règle du quartier : ce sont des fantômes. On ne peut les frapper que quand ils sont solides.,"Regel des Viertels: Das sind Geister. Du triffst sie nur, wenn sie fest sind."
+REGLA_ENTRAR_ATERRIZAJES,"Regla del barrio: caen del cielo. Cuando veas su sombra, sal de ella.","Quarter rule: they drop from the sky. When you see their shadow, get out of it.","Règle du quartier : ils tombent du ciel. Quand tu vois leur ombre, sors-en.","Regel des Viertels: Sie fallen vom Himmel. Siehst du ihren Schatten, geh raus."
+REGLA_ENTRAR_ROTATIVA,"Regla del barrio final: en cada pelea vuelve la regla de un barrio anterior. Antes de empezar, un cartel te dice cuál.",Final quarter rule: each fight brings back the rule of an earlier quarter. A sign tells you which one before it starts.,Règle du dernier quartier : chaque combat ramène la règle d’un quartier précédent. Un panneau te dit laquelle avant de commencer.,"Regel des letzten Viertels: Jeder Kampf bringt die Regel eines früheren Viertels zurück. Ein Schild sagt dir vorher, welche."
+SUENA_UN_MOVIL,(Al fondo de la avenida suena un móvil.),(A phone rings at the end of the avenue.),(Un téléphone sonne au bout de l’avenue.),(Am Ende der Allee klingelt ein Handy.)
+CAPITULO_7,Capítulo 7,Chapter 7,Chapitre 7,Kapitel 7
+CAPITULO_FINAL,Final,Final,Finale,Finale
+BARRIO_RICO,Rico abandonado,The Abandoned Rich Quarter,Le Quartier Riche Abandonné,Das verlassene Reichenviertel
+KEY,es,en,fr,de
+REGLA_VUELVE,Vuelve la regla de %s,Back from %s,Retour de : %s,Zurück aus: %s
+REGLA_TOCA_CAEN_OBJETOS,Caen objetos. Mira las sombras del suelo y apártate.,Things fall. Watch the shadows and step aside.,Des objets tombent. Surveille les ombres et écarte-toi.,Es fallen Dinge. Achte auf die Schatten und geh zur Seite.
+REGLA_TOCA_ARENA_EN_LOS_OJOS,Arena en los ojos. Agita la cámara de lado a lado para limpiarla.,Sand in your eyes. Shake the camera side to side to clear it.,Sable dans les yeux. Secoue la caméra pour l’enlever.,"Sand in den Augen. Schüttle die Kamera, um ihn loszuwerden."
+REGLA_TOCA_AMAGOS,"Amagos. Si el aviso parpadea en morado, no pulses nada.","Feints. If the warning flashes purple, press nothing.","Feintes. Si l’avertissement clignote en violet, n’appuie sur rien.","Finten. Blinkt die Warnung violett, drück nichts."
+REGLA_TOCA_DENTADURAS,Dentaduras. El vencido suelta la dentadura y va a por ti: mira abajo.,Dentures. Beaten thugs' teeth come for you: look down.,Dentiers. Les dents des gros bras battus te poursuivent : regarde en bas.,Gebisse. Die Zähne besiegter Schläger jagen dich: schau nach unten.
+REGLA_TOCA_BILLETES,"Billetes. Si le lanzan un billete a un caído, dale en el aire.","Banknotes. If a note flies to a fallen thug, hit it mid-air.","Billets. Si un billet vole vers un gros bras à terre, frappe-le en l’air.","Geldscheine. Fliegt ein Schein zu einem gefallenen Schläger, triff ihn in der Luft."
+REGLA_TOCA_ATERRIZAJES,Aterrizajes. Caen del cielo: sal de su sombra y pégale al aterrizar.,"Landings. They drop from the sky: leave their shadow, hit them on landing.","Atterrissages. Ils tombent du ciel : sors de leur ombre, frappe-les à l’atterrissage.","Landungen. Sie fallen vom Himmel: raus aus dem Schatten, triff sie bei der Landung."
+REGLA_TOCA_TRANSPARENTES,Fantasmas. Solo se les pega cuando se vuelven sólidos.,Ghosts. You can only hit them when they turn solid.,Fantômes. On ne peut les frapper que quand ils deviennent solides.,"Geister. Du triffst sie nur, wenn sie fest werden."
+CARTEL_MANSION,MANSIÓN,MANSION,MANOIR,VILLA
+CARTEL_QUIOSCO,QUIOSCO,KIOSK,KIOSQUE,KIOSK
+TELEFONO_CONSEJOS,Consejos,Tips,Conseils,Tipps
+PERSONAJE_CAMPEON,El campeón,The champion,Le champion,Der Champion
+PERSONAJE_APRENDIZ_CRISTAL,El Aprendiz de cristal,The glass apprentice,L'apprenti de verre,Der Glaslehrling
+PERSONAJE_APRENDIZ_HORMIGON,El Aprendiz de hormigón,The concrete apprentice,L'apprenti de béton,Der Betonlehrling
+PERSONAJE_APRENDIZ_GARFIO,El Aprendiz del garfio,The hook apprentice,L'apprenti crochet,Der Hakenlehrling
+PERSONAJE_APRENDIZ_LANA,El Aprendiz de lana,The wool apprentice,L'apprenti de laine,Der Wolllehrling
+PERSONAJE_APRENDIZ_CUERNOS,El Aprendiz de cuernos,The horns apprentice,L'apprenti à cornes,Der Hörnerlehrling
+GUANTES_CAMPEON_2,Guantes del campeón 2.0,Champion gloves 2.0,Gants du champion 2.0,Champion-Handschuhe 2.0
+CAMPEON_TODAVIA_NO,"Todavía no, chaval.","Not yet, kid.","Pas encore, petit.","Noch nicht, Kleiner."
+CAMPEON_JERINGA,¿Quieres ver a un campeón de verdad?,Want to see a real champion?,Tu veux voir un vrai champion ?,Willst du einen echten Champion sehen?
+CAMPEON_GIGANTE,¡EL CAMPEÓN!,THE CHAMPION!,LE CHAMPION !,DER CHAMPION!
+CAMPEON_FASE,Fase %d,Phase %d,Phase %d,Phase %d
+CAMPEON_COME,Se ha arrodillado. Come ahora: %s,He is down on one knee. Eat now: %s,Il a un genou à terre. Mange maintenant : %s,Er ist auf einem Knie. Iss jetzt: %s
+CAMPEON_COMBO,"¡Combo! Mantén %s para ir a cámara lenta y pulsa las teclas de la fila, una a una.","Combo! Hold %s for slow motion and press the keys in the row, one by one.","Combo ! Maintiens %s pour le ralenti et appuie sur les touches de la rangée, une par une.",Kombo! Halte %s für Zeitlupe und drück die Tasten der Reihe nach.
+CAMPEON_MANSION,"¡Mi casa no, que me la pagué yo!","Not my house, I paid for that!","Pas ma maison, je l’ai payée !","Nicht mein Haus, das hab ich bezahlt!"
+COMBO_QUEDAN,Quedan %d,%d left,Encore %d,Noch %d
+APRENDIZ_CRISTAL_ROTO,¡Mis guantes! Eran de imitación...,My gloves! They were knock-offs...,Mes gants ! C’étaient des contrefaçons…,Meine Handschuhe! Das waren Fälschungen…
+APRENDIZ_LANA_ATA,¡Atado!,Tied up!,Ficelé !,Gefesselt!
+CORONA_TITULO,La corona,The crown,La couronne,Die Krone
+CORONA_PREGUNTA,Los guantes del campeón son la corona: quien los lleva manda en los barrios. ¿Qué haces con ellos?,The champion's gloves are the crown: whoever wears them runs the neighbourhoods. What do you do with them?,Les gants du champion sont la couronne : qui les porte commande les quartiers. Que fais-tu d’eux ?,"Die Handschuhe des Champions sind die Krone: Wer sie trägt, regiert die Viertel. Was machst du mit ihnen?"
+CORONA_QUEDAR,Quedármela,Keep it,La garder,Behalten
+CORONA_TIRAR,Tirarla,Throw it away,La jeter,Wegwerfen
+CORONA_DEVOLVER,Devolverla al gimnasio,Return it to the gym,La rendre à la salle,Der Halle zurückgeben
+CORONA_HECHO_QUEDAR,Ahora mando yo. Creo.,I'm in charge now. I think.,C’est moi qui commande maintenant. Je crois.,Jetzt hab ich das Sagen. Glaube ich.
+CORONA_HECHO_TIRAR,A la alcantarilla. Que no mande nadie.,Down the drain. Nobody's in charge.,Dans l’égout. Plus personne ne commande.,Ab in den Gully. Keiner hat das Sagen.
+CORONA_HECHO_DEVOLVER,"Se los llevo al gimnasio. De paso, me apunto.",I'll take them to the gym. And sign up while I'm there.,Je les rapporte à la salle. Et je m’inscris au passage.,Ich bring sie in die Halle. Und melde mich gleich an.
+FINAL_DIAS_DESPUES,Unos días después,A few days later,Quelques jours plus tard,Ein paar Tage später
+FINAL_YO_1,Hola. Vengo a apuntarme a boxeo.,Hi. I'm here to sign up for boxing.,Bonjour. Je viens m’inscrire à la boxe.,Hallo. Ich will mich zum Boxen anmelden.
+FINAL_ENCARGADO_1,¿Tú? Te recuerdo. Eres el que se cayó con la comba.,You? I remember you. You're the one who tripped over the skipping rope.,Toi ? Je me souviens de toi. Tu es celui qui s’est pris les pieds dans la corde à sauter.,Du? Ich erinnere mich an dich. Du bist über das Springseil gestolpert.
+FINAL_CORONA_QUEDAR,¿Y esos guantes con lucecitas? Esto no es una discoteca.,And those gloves with little lights? This isn't a nightclub.,"Et ces gants avec des petites lumières ? Ici, c’est pas une boîte de nuit.",Und diese Handschuhe mit Lämpchen? Das hier ist keine Disco.
+FINAL_CORONA_TIRAR,Dicen que alguien ha tirado una corona a la alcantarilla. Qué cosas.,They say someone threw a crown down the drain. Imagine that.,Il paraît que quelqu’un a jeté une couronne dans l’égout. Tu imagines.,Angeblich hat jemand eine Krone in den Gully geworfen. Stell dir vor.
+FINAL_CORONA_DEVOLVER,¿Guantes devueltos? Gracias. Ahora vete.,Returned gloves? Thanks. Now leave.,"Des gants rapportés ? Merci. Maintenant, dehors.",Zurückgebrachte Handschuhe? Danke. Und jetzt raus.
+FINAL_YO_2,He vencido a todos los jefes de la ciudad.,I've beaten every boss in the city.,J’ai battu tous les chefs de la ville.,Ich hab alle Bosse der Stadt besiegt.
+FINAL_ENCARGADO_2,Y yo soy campeón de dardos. ¡Fuera!,And I'm the darts champion. Out!,"Et moi, je suis champion de fléchettes. Dehors !",Und ich bin Dartmeister. Raus!
+FINAL_YO_3,Bueno. El año que viene.,Oh well. Next year.,Tant pis. L’année prochaine.,Na gut. Nächstes Jahr.
+FINAL_FIN,Fin,The end,Fin,Ende
+FINAL_FIN_SUB,Puedes seguir jugando a por la colección dorada,You can keep playing for the golden collection,Tu peux continuer à jouer pour la collection dorée,Du kannst für die goldene Sammlung weiterspielen
+EST_TITULO,Tus estadísticas,Your stats,Tes statistiques,Deine Statistik
+EST_TIEMPO,Tiempo jugado,Time played,Temps de jeu,Spielzeit
+EST_PUNETAZOS_DADOS,Puñetazos dados,Punches thrown,Coups lancés,Geschlagene Fausthiebe
+EST_PUNETAZOS_ACERTADOS,Puñetazos acertados,Punches landed,Coups portés,Treffer
+EST_GOLPES_RECIBIDOS,Golpes recibidos,Hits taken,Coups reçus,Eingesteckte Treffer
+EST_ESQUIVAS,Esquivas perfectas,Perfect dodges,Esquives parfaites,Perfekte Ausweicher
+EST_ESQUIVAS_FALLADAS,Esquivas falladas,Missed dodges,Esquives ratées,Verpatzte Ausweicher
+EST_COMIDA_USADA,Comida usada,Food eaten,Nourriture mangée,Gegessenes Essen
+EST_TECNICAS_LANZADAS,Técnicas lanzadas,Techniques used,Techniques utilisées,Eingesetzte Techniken
+EST_MATONES_VENCIDOS,Matones vencidos,Thugs beaten,Gros bras battus,Besiegte Schläger
+EST_MAESTROS_VENCIDOS,Maestros vencidos,Masters beaten,Maîtres battus,Besiegte Meister
+EST_JEFES_VENCIDOS,Jefes vencidos,Bosses beaten,Chefs battus,Besiegte Bosse
+EST_PELEAS_GANADAS,Peleas ganadas,Fights won,Combats gagnés,Gewonnene Kämpfe
+EST_DERROTAS,Derrotas,Defeats,Défaites,Niederlagen
+EST_DINERO_ROBADO,Dinero robado,Money looted,Argent récupéré,Erbeutetes Geld
+EST_GUANTES_DORADOS,Guantes dorados,Golden gloves,Gants dorés,Goldene Handschuhe
+EST_CORONA,La corona: %s,The crown: %s,La couronne : %s,Die Krone: %s
+EST_VER_CLASIFICACION,Ver la clasificación mundial,See the world ranking,Voir le classement mondial,Weltrangliste ansehen
+CLASIF_TITULO,Clasificación mundial,World ranking,Classement mondial,Weltrangliste
+CLASIF_SUB,Los más rápidos  ·  %s  ·  versión %s,Fastest players  ·  %s  ·  version %s,Les plus rapides  ·  %s  ·  version %s,Die Schnellsten  ·  %s  ·  Version %s
+CLASIF_CARGANDO,Cargando la clasificación…,Loading the ranking…,Chargement du classement…,Rangliste wird geladen…
+CLASIF_TU_TIEMPO,Tu tiempo: %s,Your time: %s,Ton temps : %s,Deine Zeit: %s
+CLASIF_APODO,Tu apodo (12 letras),Your nickname (12 letters),Ton pseudo (12 lettres),Dein Spitzname (12 Zeichen)
+CLASIF_ENVIAR,Enviar mi marca,Submit my time,Envoyer mon temps,Zeit senden
+CLASIF_NO_ENVIAR,No enviar,Don't submit,Ne pas envoyer,Nicht senden
+CLASIF_NO_ENVIADA,Tu marca se queda solo en este ordenador.,Your time stays on this computer only.,Ton temps reste seulement sur cet appareil.,Deine Zeit bleibt nur auf diesem Gerät.
+CLASIF_ENVIANDO,Enviando…,Submitting…,Envoi…,Wird gesendet…
+CLASIF_SEGUIR,Seguir,Continue,Continuer,Weiter
+CLASIF_COL_APODO,Apodo,Nickname,Pseudo,Spitzname
+CLASIF_COL_TIEMPO,Tiempo,Time,Temps,Zeit
+CLASIF_VACIA,Todavía no hay nadie. ¡Sé el primero!,Nobody here yet. Be the first!,Personne pour l’instant. Sois le premier !,Noch niemand da. Sei der Erste!
+CLASIF_EN_LINEA,En línea,Online,En ligne,Online
+CLASIF_LOCAL,Clasificación de este ordenador,This computer's ranking,Classement de cet appareil,Rangliste dieses Geräts
+CLASIF_SIN_CONEXION,Sin conexión: se ve la de este ordenador,Offline: showing this computer's ranking,Hors ligne : classement de cet appareil,Offline: Rangliste dieses Geräts
+CLASIF_PUESTO,Tu puesto: %d.º,Your place: #%d,Ta place : #%d,Dein Platz: #%d
+CLASIF_PENDIENTES,%d por enviar cuando haya conexión,%d to submit when back online,%d à envoyer au retour de la connexion,"%d werden gesendet, sobald du online bist"
+CLASIF_YO,Yo,Me,Moi,Ich
+CLASIF_APODO_VACIO,Escribe un apodo.,Type a nickname.,Écris un pseudo.,Gib einen Spitznamen ein.
+CLASIF_APODO_LARGO,Como mucho 12 letras.,12 letters at most.,12 lettres maximum.,Höchstens 12 Zeichen.
+CLASIF_APODO_LETRAS,"Solo letras, números, espacios, _ y -.","Only letters, numbers, spaces, _ and -.","Seulement lettres, chiffres, espaces, _ et -.","Nur Buchstaben, Ziffern, Leerzeichen, _ und -."
+CLASIF_APODO_FEO,Ese apodo no vale. Prueba otro.,That nickname isn't allowed. Try another.,Ce pseudo n’est pas autorisé. Essaie un autre.,Dieser Spitzname ist nicht erlaubt. Versuch einen anderen.
+DIFICULTAD_LEYENDA,Leyenda,Legend,Légende,Legende
+DIFICULTAD_LEYENDA_DESC,Para quien ya ha visto el final: casi sin aviso y sin ayudas.,"For those who have seen the ending: barely any warning, no help.","Pour ceux qui ont vu la fin : presque aucun avertissement, aucune aide.","Für alle, die das Ende gesehen haben: kaum Warnungen, keine Hilfe."
+IDIOMA_FR,Francés,French,Français,Französisch
+IDIOMA_DE,Alemán,German,Allemand,Deutsch
+MAPA_CERRADO_CORTO,Cerrado,Locked,Fermé,Gesperrt
+TECLA_RATON,Ratón %d,Mouse %d,Souris %d,Maus %d
+CLASIF_DE_PRUEBA,Partida de prueba (con atajos): este tiempo no se envía.,Test run (with shortcuts): this time is not submitted.,Partie de test (avec raccourcis) : ce temps n’est pas envoyé.,Testlauf (mit Abkürzungen): Diese Zeit wird nicht gesendet.

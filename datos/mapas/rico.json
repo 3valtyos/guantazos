@@ -1,0 +1,525 @@
+{
+	"_nota": "Barrio final: Rico abandonado (siempre el último). Un barrio alargado en el centro de la ciudad: la Avenida del Campeón lo cruza de oeste a este, con rotondas y estatuas del campeón, mansiones vacías a los dos lados y jardines tras sus verjas. Detrás de cada fila de mansiones va una calle de servicio, y calles cortas cruzan entre ellas: a cada pelea se llega por dos caminos. Al final de la avenida, en el centro de la ciudad, la explanada de la mansión del campeón, con sitio para el gigante. Se entra desde Superhéroes por la verja sur. Sin público: las calles se cierran con verjas de las mansiones ([DOC] decisión provisional). No hay maestro.",
+	"tam": [
+		310,
+		103
+	],
+	"estilo": "rico",
+	"inicio": [
+		128,
+		99
+	],
+	"mirada_inicio": 0,
+	"calles": [
+		{
+			"id": "avenida_del_campeon",
+			"tipo": "ancha",
+			"ancho": 12,
+			"curva": false,
+			"puntos": [
+				[
+					14,
+					52
+				],
+				[
+					60,
+					52
+				],
+				[
+					128,
+					52
+				],
+				[
+					195,
+					52
+				],
+				[
+					252,
+					52
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_verja",
+			"tipo": "media",
+			"ancho": 9,
+			"curva": false,
+			"puntos": [
+				[
+					128,
+					103
+				],
+				[
+					128,
+					86
+				],
+				[
+					128,
+					52
+				]
+			]
+		},
+		{
+			"id": "paseo_de_los_jardines",
+			"tipo": "media",
+			"ancho": 6.5,
+			"curva": true,
+			"puntos": [
+				[
+					22,
+					22
+				],
+				[
+					56,
+					14
+				],
+				[
+					95,
+					16
+				],
+				[
+					140,
+					12
+				],
+				[
+					190,
+					18
+				],
+				[
+					232,
+					16
+				],
+				[
+					250,
+					30
+				]
+			]
+		},
+		{
+			"id": "calle_de_las_cocheras",
+			"tipo": "media",
+			"ancho": 6.5,
+			"curva": true,
+			"puntos": [
+				[
+					24,
+					82
+				],
+				[
+					40,
+					88
+				],
+				[
+					80,
+					84
+				],
+				[
+					128,
+					86
+				],
+				[
+					170,
+					90
+				],
+				[
+					195,
+					86
+				],
+				[
+					236,
+					84
+				],
+				[
+					252,
+					72
+				]
+			]
+		},
+		{
+			"id": "calle_del_mayordomo",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					22,
+					22
+				],
+				[
+					14,
+					52
+				],
+				[
+					24,
+					82
+				]
+			]
+		},
+		{
+			"id": "travesia_de_los_pavos_reales",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					95,
+					16
+				],
+				[
+					95,
+					52
+				]
+			]
+		},
+		{
+			"id": "travesia_del_chofer",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					80,
+					84
+				],
+				[
+					80,
+					52
+				]
+			]
+		},
+		{
+			"id": "travesia_de_las_fuentes",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					160,
+					14
+				],
+				[
+					160,
+					52
+				]
+			]
+		},
+		{
+			"id": "travesia_de_la_piscina",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					170,
+					90
+				],
+				[
+					170,
+					52
+				]
+			]
+		},
+		{
+			"id": "pasaje_del_invernadero",
+			"tipo": "estrecha",
+			"ancho": 4.5,
+			"curva": false,
+			"puntos": [
+				[
+					240,
+					22
+				],
+				[
+					240,
+					52
+				]
+			]
+		},
+		{
+			"id": "travesia_del_golf",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					215,
+					17
+				],
+				[
+					215,
+					52
+				],
+				[
+					215,
+					85
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "superheroes",
+			"abre": "siempre",
+			"puntos": [
+				[
+					128,
+					95
+				],
+				[
+					128,
+					103
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"plazas": [
+		{
+			"id": "plaza_de_la_verja",
+			"centro": [
+				128,
+				92
+			],
+			"radio": 7
+		},
+		{
+			"id": "rotonda_oeste",
+			"centro": [
+				60,
+				52
+			],
+			"radio": 10
+		},
+		{
+			"id": "glorieta_del_campeon",
+			"centro": [
+				128,
+				52
+			],
+			"radio": 11
+		},
+		{
+			"id": "rotonda_este",
+			"centro": [
+				195,
+				52
+			],
+			"radio": 10
+		},
+		{
+			"id": "explanada_de_la_mansion",
+			"centro": [
+				272,
+				52
+			],
+			"radio": 22
+		}
+	],
+	"patios": [
+		{
+			"id": "jardin_de_los_pavos",
+			"rect": [
+				86,
+				6,
+				108,
+				26
+			]
+		},
+		{
+			"id": "piscina_vacia",
+			"rect": [
+				30,
+				76,
+				52,
+				98
+			]
+		},
+		{
+			"id": "pista_de_tenis",
+			"rect": [
+				180,
+				76,
+				210,
+				98
+			]
+		},
+		{
+			"id": "invernadero",
+			"rect": [
+				222,
+				6,
+				244,
+				26
+			]
+		}
+	],
+	"callejones": [
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					56,
+					14
+				],
+				[
+					48,
+					4
+				],
+				[
+					36,
+					3
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					140,
+					12
+				],
+				[
+					146,
+					3
+				],
+				[
+					154,
+					3
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					236,
+					84
+				],
+				[
+					244,
+					96
+				],
+				[
+					262,
+					96
+				],
+				[
+					272,
+					74
+				]
+			]
+		}
+	],
+	"edificios": {
+		"mansion_del_campeon": {
+			"rect": [
+				292,
+				28,
+				309,
+				76
+			],
+			"puerta": [
+				292,
+				52
+			],
+			"mira": "o",
+			"uso": "bar_jefe"
+		},
+		"quiosco": {
+			"rect": [
+				114,
+				88,
+				119,
+				96
+			],
+			"puerta": [
+				119,
+				92
+			],
+			"mira": "e",
+			"uso": "puesto"
+		}
+	},
+	"hito": {
+		"tipo": "estatua_campeon",
+		"pos": [
+			272,
+			20
+		],
+		"alto": 40
+	},
+	"peleas": [
+		{
+			"id": "r1",
+			"pos": [
+				128,
+				52
+			],
+			"lugar": "glorieta"
+		},
+		{
+			"id": "r2",
+			"pos": [
+				60,
+				52
+			],
+			"lugar": "rotonda_oeste"
+		},
+		{
+			"id": "r3",
+			"pos": [
+				195,
+				52
+			],
+			"lugar": "rotonda_este",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "r4",
+			"pos": [
+				97,
+				16
+			],
+			"lugar": "jardin"
+		},
+		{
+			"id": "r5",
+			"pos": [
+				41,
+				87
+			],
+			"lugar": "piscina"
+		},
+		{
+			"id": "r6",
+			"pos": [
+				195,
+				87
+			],
+			"lugar": "tenis"
+		},
+		{
+			"id": "r7",
+			"pos": [
+				233,
+				16
+			],
+			"lugar": "invernadero",
+			"reto": "sin_que_te_toquen"
+		}
+	],
+	"jefe": [
+		272,
+		52
+	],
+	"puesto": [
+		123,
+		92
+	]
+}

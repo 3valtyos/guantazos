@@ -1,0 +1,575 @@
+{
+	"_nota": "Mapa provisional del barrio de los borrachos: casco antiguo. Una calle mayor que serpentea del gimnasio al bar del jefe y dos calles de atrás, unidas por travesías como los peldaños de una escalera. Plaza mayor irregular, un patio con pasajes bajo arcos y callejones en codo. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		150,
+		125
+	],
+	"inicio": [
+		22,
+		107
+	],
+	"mirada_inicio": 90,
+	"calles": [
+		{
+			"id": "calle_mayor",
+			"tipo": "ancha",
+			"ancho": 10,
+			"curva": true,
+			"puntos": [
+				[
+					16,
+					107
+				],
+				[
+					42,
+					92
+				],
+				[
+					40,
+					70
+				],
+				[
+					60,
+					54
+				],
+				[
+					86,
+					60
+				],
+				[
+					106,
+					44
+				],
+				[
+					110,
+					26
+				],
+				[
+					124,
+					18
+				]
+			]
+		},
+		{
+			"id": "calle_alta",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					22,
+					107
+				],
+				[
+					12,
+					82
+				],
+				[
+					18,
+					54
+				],
+				[
+					32,
+					34
+				],
+				[
+					58,
+					24
+				],
+				[
+					86,
+					26
+				],
+				[
+					110,
+					26
+				]
+			]
+		},
+		{
+			"id": "calle_baja",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					42,
+					92
+				],
+				[
+					72,
+					104
+				],
+				[
+					100,
+					98
+				],
+				[
+					120,
+					80
+				],
+				[
+					134,
+					52
+				],
+				[
+					124,
+					18
+				]
+			]
+		},
+		{
+			"id": "travesia_fuente",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					40,
+					70
+				],
+				[
+					18,
+					54
+				]
+			]
+		},
+		{
+			"id": "travesia_kiosco",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": true,
+			"puntos": [
+				[
+					60,
+					54
+				],
+				[
+					56,
+					40
+				],
+				[
+					58,
+					24
+				]
+			]
+		},
+		{
+			"id": "travesia_mercado",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					86,
+					60
+				],
+				[
+					90,
+					80
+				],
+				[
+					100,
+					98
+				]
+			]
+		},
+		{
+			"id": "travesia_toldos",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					106,
+					44
+				],
+				[
+					134,
+					52
+				]
+			]
+		},
+		{
+			"id": "pasaje_patio_n",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					78,
+					66
+				],
+				[
+					74,
+					74
+				]
+			]
+		},
+		{
+			"id": "pasaje_patio_s",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					70,
+					86
+				],
+				[
+					72,
+					101
+				]
+			]
+		}
+	],
+	"plazas": [
+		{
+			"id": "plaza_gimnasio",
+			"centro": [
+				22,
+				107
+			],
+			"radio": 7
+		},
+		{
+			"id": "plaza_mayor",
+			"poligono": [
+				[
+					74,
+					50
+				],
+				[
+					94,
+					48
+				],
+				[
+					100,
+					62
+				],
+				[
+					92,
+					72
+				],
+				[
+					76,
+					68
+				]
+			]
+		},
+		{
+			"id": "plaza_jefe",
+			"centro": [
+				124,
+				18
+			],
+			"radio": 10
+		},
+		{
+			"id": "plaza_p1",
+			"centro": [
+				42,
+				92
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_fuente",
+			"centro": [
+				18,
+				54
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_p3",
+			"centro": [
+				72,
+				104
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_kiosco",
+			"centro": [
+				58,
+				24
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_toldos",
+			"centro": [
+				106,
+				44
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_p6",
+			"centro": [
+				134,
+				52
+			],
+			"radio": 8
+		}
+	],
+	"patios": [
+		{
+			"id": "patio_vecinos",
+			"rect": [
+				62,
+				74,
+				80,
+				86
+			]
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				76,
+				70
+			],
+			"calle": "pasaje_patio_n",
+			"tipo": "arco"
+		},
+		{
+			"pos": [
+				71,
+				94
+			],
+			"calle": "pasaje_patio_s",
+			"tipo": "arco"
+		},
+		{
+			"pos": [
+				57,
+				34
+			],
+			"calle": "travesia_kiosco",
+			"tipo": "arco"
+		}
+	],
+	"callejones": [
+		{
+			"id": "callejon_bodega",
+			"premio": "maestro",
+			"ancho": 3.2,
+			"puntos": [
+				[
+					96,
+					29
+				],
+				[
+					98,
+					37
+				],
+				[
+					90,
+					41
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					50,
+					62
+				],
+				[
+					55,
+					72
+				],
+				[
+					49,
+					79
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					112,
+					88
+				],
+				[
+					117,
+					104
+				],
+				[
+					130,
+					107
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					29,
+					39
+				],
+				[
+					38,
+					44
+				],
+				[
+					44,
+					53
+				],
+				[
+					52,
+					58
+				]
+			]
+		}
+	],
+	"edificios": {
+		"gimnasio": {
+			"rect": [
+				2,
+				99,
+				15,
+				115
+			],
+			"puerta": [
+				15,
+				107
+			],
+			"mira": "e",
+			"uso": "gimnasio"
+		},
+		"bar_jefe": {
+			"uso": "bar_jefe",
+			"rect": [
+				116,
+				0,
+				132,
+				8
+			],
+			"puerta": [
+				124,
+				8
+			],
+			"mira": "s"
+		},
+		"bodega": {
+			"entrable": true,
+			"rect": [
+				80,
+				36,
+				90,
+				46
+			],
+			"puerta": [
+				90,
+				41
+			],
+			"mira": "e",
+			"uso": "bodega"
+		}
+	},
+	"hito": {
+		"tipo": "botella",
+		"pos": [
+			124,
+			4
+		],
+		"alto": 26
+	},
+	"peleas": [
+		{
+			"id": "p1",
+			"pos": [
+				42,
+				92
+			],
+			"lugar": "terraza"
+		},
+		{
+			"id": "p2",
+			"pos": [
+				18,
+				54
+			],
+			"lugar": "plaza_fuente",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "p3",
+			"pos": [
+				72,
+				104
+			],
+			"lugar": "bancos"
+		},
+		{
+			"id": "p4",
+			"pos": [
+				58,
+				24
+			],
+			"lugar": "kiosco"
+		},
+		{
+			"id": "p5",
+			"pos": [
+				106,
+				44
+			],
+			"lugar": "aparcamiento",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "p6",
+			"pos": [
+				134,
+				52
+			],
+			"lugar": "terraza"
+		}
+	],
+	"jefe": [
+		124,
+		18
+	],
+	"maestro": [
+		85,
+		41
+	],
+	"puesto": [
+		88,
+		56
+	],
+	"salidas": [
+		{
+			"a": "obras",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					124,
+					18
+				],
+				[
+					140,
+					26
+				],
+				[
+					150,
+					26
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"estilo": "ciudad"
+}

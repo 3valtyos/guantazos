@@ -1,0 +1,676 @@
+{
+	"_nota": "Mapa provisional de Obras (capítulo 2): una gran obra vallada en el centro con la grúa del jefe, visible desde todo el barrio. Una ronda irregular la rodea, y de ella salen calles a medio asfaltar hacia las afueras, unidas por calles exteriores. Andamios que cruzan las calles y zanjas valladas que las estrechan. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		160,
+		135
+	],
+	"inicio": [
+		8,
+		64
+	],
+	"mirada_inicio": 90,
+	"calles": [
+		{
+			"id": "avenida_entrada",
+			"tipo": "ancha",
+			"ancho": 12,
+			"curva": true,
+			"puntos": [
+				[
+					0,
+					64
+				],
+				[
+					28,
+					68
+				],
+				[
+					47,
+					66
+				]
+			]
+		},
+		{
+			"id": "ronda_obra",
+			"tipo": "media",
+			"ancho": 9,
+			"cerrada": true,
+			"puntos": [
+				[
+					47,
+					66
+				],
+				[
+					54,
+					38
+				],
+				[
+					82,
+					26
+				],
+				[
+					114,
+					38
+				],
+				[
+					126,
+					66
+				],
+				[
+					112,
+					96
+				],
+				[
+					82,
+					108
+				],
+				[
+					54,
+					96
+				]
+			]
+		},
+		{
+			"id": "calle_norte",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					54,
+					38
+				],
+				[
+					44,
+					16
+				],
+				[
+					22,
+					9
+				]
+			]
+		},
+		{
+			"id": "calle_nordeste",
+			"tipo": "media",
+			"ancho": 9,
+			"curva": false,
+			"puntos": [
+				[
+					114,
+					38
+				],
+				[
+					134,
+					16
+				]
+			]
+		},
+		{
+			"id": "calle_sudeste",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					112,
+					96
+				],
+				[
+					132,
+					118
+				],
+				[
+					150,
+					104
+				]
+			]
+		},
+		{
+			"id": "calle_sur",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					54,
+					96
+				],
+				[
+					40,
+					118
+				],
+				[
+					18,
+					124
+				]
+			]
+		},
+		{
+			"id": "afueras_oeste",
+			"tipo": "estrecha",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					18,
+					124
+				],
+				[
+					8,
+					98
+				],
+				[
+					10,
+					66
+				]
+			]
+		},
+		{
+			"id": "afueras_noroeste",
+			"tipo": "estrecha",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					22,
+					9
+				],
+				[
+					9,
+					34
+				],
+				[
+					10,
+					62
+				]
+			]
+		},
+		{
+			"id": "afueras_este",
+			"tipo": "media",
+			"ancho": 9,
+			"curva": true,
+			"puntos": [
+				[
+					134,
+					16
+				],
+				[
+					151,
+					40
+				],
+				[
+					153,
+					76
+				],
+				[
+					150,
+					104
+				]
+			]
+		},
+		{
+			"id": "calle_este",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": false,
+			"puntos": [
+				[
+					126,
+					66
+				],
+				[
+					153,
+					70
+				]
+			]
+		},
+		{
+			"id": "entrada_obra_sur",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": false,
+			"puntos": [
+				[
+					82,
+					106
+				],
+				[
+					82,
+					84
+				]
+			]
+		},
+		{
+			"id": "entrada_obra_este",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": false,
+			"puntos": [
+				[
+					124,
+					66
+				],
+				[
+					102,
+					66
+				]
+			]
+		},
+		{
+			"id": "pasaje_patio_e",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					152,
+					88
+				],
+				[
+					143,
+					88
+				]
+			]
+		},
+		{
+			"id": "pasaje_patio_o",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					129,
+					87
+				],
+				[
+					119,
+					84
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "borrachos",
+			"abre": "siempre",
+			"puntos": [
+				[
+					8,
+					64
+				],
+				[
+					0,
+					64
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "playa",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					151,
+					40
+				],
+				[
+					160,
+					40
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"plazas": [
+		{
+			"id": "obra_central",
+			"centro": [
+				82,
+				66
+			],
+			"radio": 20,
+			"suelo": "tierra"
+		},
+		{
+			"id": "plaza_entrada",
+			"centro": [
+				8,
+				64
+			],
+			"radio": 6
+		},
+		{
+			"id": "plaza_o1",
+			"centro": [
+				8,
+				98
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_o2",
+			"centro": [
+				12,
+				32
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_o3",
+			"centro": [
+				54,
+				96
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_o4",
+			"centro": [
+				54,
+				38
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_o5",
+			"centro": [
+				134,
+				16
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_o6",
+			"centro": [
+				153,
+				76
+			],
+			"radio": 7
+		},
+		{
+			"id": "plaza_o7",
+			"centro": [
+				132,
+				118
+			],
+			"radio": 8
+		}
+	],
+	"vallas": [
+		{
+			"id": "valla_obra",
+			"centro": [
+				82,
+				66
+			],
+			"radio": 21,
+			"ancho": 0.8,
+			"puertas": [
+				90,
+				0
+			],
+			"hueco": 6
+		}
+	],
+	"zanjas": [
+		{
+			"id": "zanja_ronda_norte",
+			"rect": [
+				72,
+				21,
+				86,
+				25
+			]
+		},
+		{
+			"id": "zanja_sur",
+			"rect": [
+				32,
+				112,
+				38,
+				120
+			]
+		}
+	],
+	"patios": [
+		{
+			"id": "patio_obra",
+			"rect": [
+				129,
+				80,
+				143,
+				94
+			]
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				48,
+				26
+			],
+			"calle": "calle_norte",
+			"tipo": "andamio"
+		},
+		{
+			"pos": [
+				100,
+				30
+			],
+			"calle": "ronda_obra",
+			"tipo": "andamio"
+		},
+		{
+			"pos": [
+				147,
+				88
+			],
+			"calle": "pasaje_patio_e",
+			"tipo": "andamio"
+		},
+		{
+			"pos": [
+				124,
+				85
+			],
+			"calle": "pasaje_patio_o",
+			"tipo": "andamio"
+		}
+	],
+	"callejones": [
+		{
+			"id": "callejon_caseta",
+			"premio": "maestro",
+			"ancho": 3.2,
+			"puntos": [
+				[
+					97,
+					31
+				],
+				[
+					96,
+					20
+				],
+				[
+					106,
+					13
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					151,
+					56
+				],
+				[
+					140,
+					52
+				],
+				[
+					136,
+					58
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					45,
+					112
+				],
+				[
+					56,
+					122
+				],
+				[
+					70,
+					122
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					30,
+					63
+				],
+				[
+					26,
+					50
+				],
+				[
+					34,
+					41
+				],
+				[
+					47,
+					29
+				]
+			]
+		}
+	],
+	"edificios": {
+		"caseta_maestro": {
+			"entrable": true,
+			"rect": [
+				106,
+				7,
+				117,
+				17
+			],
+			"puerta": [
+				106,
+				13
+			],
+			"mira": "o",
+			"uso": "caseta_maestro"
+		},
+		"grua": {
+			"rect": [
+				76,
+				50,
+				88,
+				57
+			],
+			"puerta": [
+				82,
+				57
+			],
+			"mira": "s",
+			"uso": "grua"
+		}
+	},
+	"hito": {
+		"tipo": "grua",
+		"pos": [
+			82,
+			53
+		],
+		"alto": 34
+	},
+	"peleas": [
+		{
+			"id": "o1",
+			"pos": [
+				8,
+				98
+			],
+			"lugar": "hormigonera"
+		},
+		{
+			"id": "o2",
+			"pos": [
+				12,
+				32
+			],
+			"lugar": "ladrillos",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "o3",
+			"pos": [
+				54,
+				96
+			],
+			"lugar": "zanja"
+		},
+		{
+			"id": "o4",
+			"pos": [
+				54,
+				38
+			],
+			"lugar": "andamio"
+		},
+		{
+			"id": "o5",
+			"pos": [
+				134,
+				16
+			],
+			"lugar": "palets",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "o6",
+			"pos": [
+				153,
+				76
+			],
+			"lugar": "casetas"
+		},
+		{
+			"id": "o7",
+			"pos": [
+				132,
+				118
+			],
+			"lugar": "excavadora"
+		}
+	],
+	"jefe": [
+		82,
+		64
+	],
+	"maestro": [
+		111,
+		12
+	],
+	"puesto": [
+		100,
+		100
+	],
+	"estilo": "obras"
+}

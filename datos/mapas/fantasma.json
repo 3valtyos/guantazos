@@ -1,0 +1,68 @@
+{
+	"_nota": "Fantasma (capítulo provisional; se abre al vencer a Borja Mari, de Cayetano). Calles estrechas y torcidas con farolas que parpadean; una calle en zigzag sube la cuesta hasta la Casa Encantada (el punto alto). Cementerio pequeño con muro y dos puertas, patios y pasadizos ocultos. La pelea contra el jefe es dentro del salón de la casa (el punto del jefe está dentro; se entra por la puerta). El suelo es llano: la cuesta solo se ve (bancales y muros de piedra), no se sube de verdad [SUSTITUTO].",
+	"tam": [160, 140],
+	"estilo": "fantasma",
+	"inicio": [126, 6],
+	"mirada_inicio": 180,
+	"calles": [
+		{"id": "calle_del_farol", "tipo": "estrecha", "ancho": 6, "curva": true, "puntos": [[126, 0], [122, 14], [117, 32], [104, 46], [112, 60]]},
+		{"id": "calle_de_las_beatas", "tipo": "estrecha", "ancho": 5.5, "curva": true, "puntos": [[122, 14], [100, 24], [84, 22], [62, 16], [40, 22], [22, 14]]},
+		{"id": "calle_del_lavadero", "tipo": "estrecha", "ancho": 5.5, "curva": true, "puntos": [[22, 14], [13, 36], [22, 58], [15, 80], [28, 94]]},
+		{"id": "cuesta_de_la_casa", "tipo": "media", "ancho": 6.5, "curva": false, "puntos": [[112, 60], [88, 70], [64, 62], [46, 74], [62, 86], [44, 98], [34, 104]]},
+		{"id": "calle_del_cementerio", "tipo": "estrecha", "ancho": 6, "curva": true, "puntos": [[112, 60], [131, 67], [140, 88]]},
+		{"id": "calle_del_reloj", "tipo": "estrecha", "ancho": 5.5, "curva": true, "puntos": [[126, 110], [106, 104], [92, 100], [76, 94], [62, 86]]},
+		{"id": "pasaje_de_los_gatos", "tipo": "pasaje", "ancho": 4.5, "curva": true, "puntos": [[62, 16], [66, 40], [64, 62]]},
+		{"id": "calle_del_pozo_viejo", "tipo": "estrecha", "ancho": 5, "curva": true, "puntos": [[117, 32], [138, 40], [131, 67]]},
+		{"id": "bajada_del_lavadero", "tipo": "pasaje", "ancho": 4.5, "curva": false, "puntos": [[28, 94], [44, 98]]}
+	],
+	"salidas": [
+		{"a": "cayetano", "abre": "siempre", "puntos": [[126, 8], [126, 0]], "ancho": 9}
+	],
+	"plazas": [
+		{"id": "plaza_entrada", "centro": [126, 8], "radio": 6},
+		{"id": "plazuela_del_farol", "centro": [117, 32], "radio": 8},
+		{"id": "plazuela_de_los_gatos", "centro": [62, 16], "radio": 8},
+		{"id": "plaza_del_pozo", "centro": [112, 60], "radio": 10},
+		{"id": "rellano_de_la_cuesta", "centro": [64, 62], "radio": 8},
+		{"id": "lavadero", "centro": [22, 58], "radio": 8},
+		{"id": "plaza_del_reloj_parado", "centro": [92, 100], "radio": 9},
+		{"id": "explanada_de_la_casa", "centro": [34, 103], "radio": 11},
+		{"id": "cementerio", "rect": [124, 88, 156, 124], "suelo": "cementerio"}
+	],
+	"muros": [
+		{"_nota": "Tapia del cementerio, con la puerta norte (x 140) y la oeste (z 110)", "ancho": 0.8, "puntos": [[124, 88], [136.5, 88]]},
+		{"ancho": 0.8, "puntos": [[143.5, 88], [156, 88], [156, 124], [124, 124], [124, 113.5]]},
+		{"ancho": 0.8, "puntos": [[124, 106.5], [124, 88]]}
+	],
+	"cuesta": {"poligono": [[2, 86], [40, 84], [74, 106], [70, 140], [2, 140]]},
+	"patios": [
+		{"id": "patio_de_las_sabanas", "rect": [30, 34, 44, 46]},
+		{"id": "patio_de_la_medium", "rect": [79, 43, 91, 54]}
+	],
+	"arcos": [
+		{"pos": [66, 40], "calle": "pasaje_de_los_gatos", "tipo": "pasadizo"},
+		{"pos": [13, 36], "calle": "calle_del_lavadero", "tipo": "arco"}
+	],
+	"callejones": [
+		{"id": "tras_la_tienda_de_velas", "premio": "maestro", "ancho": 3.0, "puntos": [[104, 46], [94, 42], [86, 48]]},
+		{"id": "callejon_comida", "premio": "comida", "ancho": 3.0, "puntos": [[22, 58], [30, 52], [36, 44]]},
+		{"id": "callejon_dinero", "premio": "dinero", "ancho": 3.0, "puntos": [[131, 67], [148, 58], [152, 44]]},
+		{"id": "callejon_atajo", "premio": "atajo", "ancho": 3.0, "puntos": [[88, 70], [90, 84], [92, 100]]}
+	],
+	"edificios": {
+		"casa_encantada": {"rect": [12, 114, 58, 138], "puerta": [34, 114], "mira": "n", "uso": "bar_jefe", "entrable": true}
+	},
+	"hito": {"tipo": "casa_encantada", "pos": [48, 124], "alto": 30},
+	"peleas": [
+		{"id": "f1", "pos": [117, 32], "lugar": "farol"},
+		{"id": "f2", "pos": [62, 16], "lugar": "gatos"},
+		{"id": "f3", "pos": [112, 60], "lugar": "pozo"},
+		{"id": "f4", "pos": [64, 62], "lugar": "cuesta", "reto": "sin_que_te_toquen"},
+		{"id": "f5", "pos": [22, 58], "lugar": "lavadero"},
+		{"id": "f6", "pos": [92, 100], "lugar": "reloj", "reto": "sin_que_te_toquen"},
+		{"id": "f7", "pos": [140, 106], "lugar": "cementerio"}
+	],
+	"jefe": [35, 127],
+	"maestro": [85, 49],
+	"puesto": [102, 55]
+}

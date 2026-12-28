@@ -1,0 +1,574 @@
+{
+	"_nota": "Mapa provisional de Superhéroes (capítulo 8). Una C de rascacielos alrededor de una manzana central muy alta. Al este la avenida de los rascacielos; al sur la calle de los cines y la plaza de la torre de la antena (el punto alto); al oeste un laberinto de callejuelas en zigzag; al norte la avenida por la que se entra. Las azoteas (lista «azoteas») son edificios más altos, con depósitos y antenas: de ahí saltan los que caen del cielo. El jefe espera en la plaza de la estatua, al suroeste. La entrada mira al norte, hacia el hueco del capítulo 7 (el barrio final): cuando exista, la calle seguirá por allí. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		160,
+		131
+	],
+	"estilo": "superheroes",
+	"inicio": [
+		138,
+		5
+	],
+	"mirada_inicio": 180,
+	"calles": [
+		{
+			"id": "avenida_de_los_rascacielos",
+			"tipo": "ancha",
+			"ancho": 11,
+			"curva": true,
+			"puntos": [
+				[
+					138,
+					0
+				],
+				[
+					138,
+					19
+				],
+				[
+					143,
+					41
+				],
+				[
+					136,
+					65
+				],
+				[
+					142,
+					87
+				],
+				[
+					136,
+					113
+				]
+			]
+		},
+		{
+			"id": "calle_de_los_cines",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					136,
+					113
+				],
+				[
+					112,
+					106
+				],
+				[
+					88,
+					115
+				],
+				[
+					64,
+					106
+				],
+				[
+					40,
+					113
+				],
+				[
+					24,
+					107
+				]
+			]
+		},
+		{
+			"id": "calle_en_zigzag",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": false,
+			"puntos": [
+				[
+					24,
+					107
+				],
+				[
+					38,
+					91
+				],
+				[
+					24,
+					75
+				],
+				[
+					38,
+					59
+				],
+				[
+					24,
+					43
+				],
+				[
+					40,
+					19
+				]
+			]
+		},
+		{
+			"id": "calle_del_borde",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					24,
+					107
+				],
+				[
+					9,
+					87
+				],
+				[
+					10,
+					61
+				],
+				[
+					12,
+					35
+				],
+				[
+					40,
+					19
+				]
+			]
+		},
+		{
+			"id": "pasaje_del_metro",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"curva": false,
+			"puntos": [
+				[
+					10,
+					61
+				],
+				[
+					24,
+					75
+				]
+			]
+		},
+		{
+			"id": "avenida_sur",
+			"tipo": "ancha",
+			"ancho": 10,
+			"curva": true,
+			"puntos": [
+				[
+					40,
+					19
+				],
+				[
+					70,
+					15
+				],
+				[
+					100,
+					21
+				],
+				[
+					122,
+					15
+				],
+				[
+					138,
+					13
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_gasolinera",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					122,
+					15
+				],
+				[
+					118,
+					27
+				],
+				[
+					124,
+					41
+				],
+				[
+					143,
+					41
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "rico",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					138,
+					7
+				],
+				[
+					138,
+					0
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "cayetano",
+			"abre": "siempre",
+			"puntos": [
+				[
+					138,
+					72
+				],
+				[
+					160,
+					72
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"plazas": [
+		{
+			"id": "plaza_de_la_antena",
+			"centro": [
+				136,
+				113
+			],
+			"radio": 12
+		},
+		{
+			"id": "plaza_de_la_estatua",
+			"centro": [
+				24,
+				107
+			],
+			"radio": 14
+		},
+		{
+			"id": "plaza_de_los_heroes",
+			"centro": [
+				40,
+				19
+			],
+			"radio": 11
+		},
+		{
+			"id": "plaza_entrada",
+			"centro": [
+				138,
+				9
+			],
+			"radio": 7
+		},
+		{
+			"id": "cruce_del_zigzag",
+			"centro": [
+				38,
+				59
+			],
+			"radio": 8
+		},
+		{
+			"id": "plazoleta_del_cine",
+			"centro": [
+				88,
+				115
+			],
+			"radio": 8
+		},
+		{
+			"id": "glorieta_de_la_avenida",
+			"centro": [
+				136,
+				65
+			],
+			"radio": 9
+		},
+		{
+			"id": "parada_de_autobus",
+			"centro": [
+				100,
+				21
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_de_los_rascacielos",
+			"centro": [
+				140,
+				41
+			],
+			"radio": 9
+		}
+	],
+	"patios": [
+		{
+			"id": "gasolinera",
+			"rect": [
+				118,
+				35,
+				128,
+				47
+			]
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				9,
+				87
+			],
+			"calle": "calle_del_borde",
+			"tipo": "arco"
+		},
+		{
+			"pos": [
+				118,
+				27
+			],
+			"calle": "calle_de_la_gasolinera",
+			"tipo": "arco"
+		}
+	],
+	"callejones": [
+		{
+			"id": "tras_la_imprenta",
+			"premio": "maestro",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					70,
+					15
+				],
+				[
+					70,
+					5
+				],
+				[
+					86,
+					4
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					64,
+					106
+				],
+				[
+					60,
+					124
+				],
+				[
+					46,
+					125
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					143,
+					41
+				],
+				[
+					155,
+					33
+				],
+				[
+					155,
+					21
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					112,
+					106
+				],
+				[
+					118,
+					97
+				],
+				[
+					140,
+					91
+				]
+			]
+		}
+	],
+	"edificios": {
+		"cuartel": {
+			"rect": [
+				10,
+				121,
+				22,
+				127
+			],
+			"puerta": [
+				16,
+				121
+			],
+			"mira": "n",
+			"uso": "bar_jefe"
+		}
+	},
+	"azoteas": [
+		{
+			"rect": [
+				0,
+				128,
+				160,
+				131
+			]
+		},
+		{
+			"rect": [
+				157,
+				0,
+				160,
+				131
+			]
+		},
+		{
+			"rect": [
+				0,
+				0,
+				3,
+				131
+			]
+		},
+		{
+			"rect": [
+				50,
+				33,
+				110,
+				93
+			]
+		},
+		{
+			"rect": [
+				146,
+				73,
+				157,
+				105
+			]
+		},
+		{
+			"rect": [
+				92,
+				0,
+				118,
+				10
+			]
+		},
+		{
+			"rect": [
+				3,
+				0,
+				30,
+				13
+			]
+		}
+	],
+	"hito": {
+		"tipo": "antena",
+		"pos": [
+			148,
+			122
+		],
+		"alto": 32
+	},
+	"peleas": [
+		{
+			"id": "h1",
+			"pos": [
+				140,
+				41
+			],
+			"lugar": "rascacielos"
+		},
+		{
+			"id": "h2",
+			"pos": [
+				136,
+				113
+			],
+			"lugar": "antena",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "h3",
+			"pos": [
+				88,
+				115
+			],
+			"lugar": "cines"
+		},
+		{
+			"id": "h4",
+			"pos": [
+				38,
+				59
+			],
+			"lugar": "callejuelas"
+		},
+		{
+			"id": "h5",
+			"pos": [
+				40,
+				19
+			],
+			"lugar": "heroes"
+		},
+		{
+			"id": "h6",
+			"pos": [
+				100,
+				21
+			],
+			"lugar": "parada",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "h7",
+			"pos": [
+				136,
+				65
+			],
+			"lugar": "glorieta"
+		}
+	],
+	"jefe": [
+		24,
+		107
+	],
+	"maestro": [
+		86,
+		4
+	],
+	"puesto": [
+		112,
+		18
+	]
+}

@@ -1,0 +1,639 @@
+{
+	"_nota": "Mapa provisional de Jubilados (capítulo 5): un parque con estanque y campo de petanca en el noreste, rodeado por soportales al oeste y al sur. Al oeste, el barrio viejo de patios con ropa tendida y calles estrechas; la torre del reloj en la plaza de entrada. Doña Puntada cose en una corrala del suroeste. Callejones con bancos. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		160,
+		140
+	],
+	"estilo": "jubilados",
+	"inicio": [
+		70,
+		8
+	],
+	"mirada_inicio": 180,
+	"calles": [
+		{
+			"id": "calle_del_reloj",
+			"tipo": "media",
+			"ancho": 8,
+			"puntos": [
+				[
+					70,
+					0
+				],
+				[
+					70,
+					30
+				]
+			]
+		},
+		{
+			"id": "soportales_oeste",
+			"tipo": "ancha",
+			"ancho": 10,
+			"curva": true,
+			"puntos": [
+				[
+					70,
+					30
+				],
+				[
+					85,
+					46
+				],
+				[
+					87,
+					76
+				],
+				[
+					96,
+					96
+				]
+			]
+		},
+		{
+			"id": "soportales_sur",
+			"tipo": "ancha",
+			"ancho": 10,
+			"curva": true,
+			"puntos": [
+				[
+					96,
+					96
+				],
+				[
+					124,
+					100
+				],
+				[
+					151,
+					97
+				]
+			]
+		},
+		{
+			"id": "calle_mayor",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					70,
+					30
+				],
+				[
+					48,
+					44
+				],
+				[
+					31,
+					62
+				],
+				[
+					30,
+					94
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_iglesia",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					0,
+					96
+				],
+				[
+					30,
+					94
+				],
+				[
+					60,
+					100
+				],
+				[
+					96,
+					96
+				]
+			]
+		},
+		{
+			"id": "calle_del_lavadero",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					48,
+					44
+				],
+				[
+					36,
+					26
+				],
+				[
+					20,
+					12
+				],
+				[
+					44,
+					8
+				],
+				[
+					70,
+					18
+				]
+			]
+		},
+		{
+			"id": "calle_del_tendedero",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"puntos": [
+				[
+					31,
+					62
+				],
+				[
+					58,
+					64
+				],
+				[
+					86,
+					62
+				]
+			]
+		},
+		{
+			"id": "calle_del_asilo",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					60,
+					100
+				],
+				[
+					64,
+					124
+				],
+				[
+					100,
+					128
+				],
+				[
+					130,
+					118
+				],
+				[
+					151,
+					97
+				]
+			]
+		},
+		{
+			"id": "calle_del_hogar",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"puntos": [
+				[
+					96,
+					96
+				],
+				[
+					100,
+					128
+				]
+			]
+		},
+		{
+			"id": "entrada_corrala",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"puntos": [
+				[
+					24,
+					96
+				],
+				[
+					24,
+					106
+				]
+			]
+		},
+		{
+			"id": "trasera_corrala",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": true,
+			"puntos": [
+				[
+					40,
+					122
+				],
+				[
+					52,
+					126
+				],
+				[
+					64,
+					124
+				]
+			]
+		},
+		{
+			"id": "calle_del_pozo",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					24,
+					36
+				],
+				[
+					20,
+					50
+				],
+				[
+					31,
+					62
+				]
+			]
+		},
+		{
+			"id": "pasaje_tendedero",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"puntos": [
+				[
+					46,
+					84
+				],
+				[
+					46,
+					96
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "futbolero",
+			"abre": "siempre",
+			"puntos": [
+				[
+					70,
+					8
+				],
+				[
+					70,
+					0
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "cayetano",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					8,
+					96
+				],
+				[
+					0,
+					96
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"plazas": [
+		{
+			"id": "parque",
+			"poligono": [
+				[
+					91,
+					6
+				],
+				[
+					154,
+					6
+				],
+				[
+					154,
+					76
+				],
+				[
+					128,
+					91
+				],
+				[
+					91,
+					76
+				]
+			],
+			"suelo": "cesped"
+		},
+		{
+			"id": "petanca",
+			"rect": [
+				100,
+				50,
+				120,
+				64
+			],
+			"suelo": "tierra"
+		},
+		{
+			"id": "plaza_del_reloj",
+			"centro": [
+				70,
+				30
+			],
+			"radio": 10
+		},
+		{
+			"id": "plaza_soportales",
+			"centro": [
+				124,
+				100
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_bancos",
+			"centro": [
+				64,
+				124
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_asilo",
+			"centro": [
+				100,
+				128
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_entrada_corrala",
+			"centro": [
+				24,
+				97
+			],
+			"radio": 6
+		}
+	],
+	"patios": [
+		{
+			"id": "patio_lavadero",
+			"rect": [
+				18,
+				20,
+				38,
+				38
+			]
+		},
+		{
+			"id": "patio_tendedero",
+			"rect": [
+				36,
+				66,
+				56,
+				86
+			]
+		},
+		{
+			"id": "corrala",
+			"rect": [
+				8,
+				104,
+				40,
+				134
+			]
+		}
+	],
+	"agua": [
+		{
+			"id": "estanque",
+			"centro": [
+				132,
+				32
+			],
+			"radio": 10
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				86,
+				58
+			],
+			"calle": "soportales_oeste",
+			"tipo": "soportal"
+		},
+		{
+			"pos": [
+				88,
+				82
+			],
+			"calle": "soportales_oeste",
+			"tipo": "soportal"
+		},
+		{
+			"pos": [
+				110,
+				99
+			],
+			"calle": "soportales_sur",
+			"tipo": "soportal"
+		},
+		{
+			"pos": [
+				140,
+				99
+			],
+			"calle": "soportales_sur",
+			"tipo": "soportal"
+		}
+	],
+	"callejones": [
+		{
+			"id": "callejon_de_los_bancos",
+			"premio": "maestro",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					130,
+					118
+				],
+				[
+					140,
+					127
+				],
+				[
+					153,
+					132
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					31,
+					62
+				],
+				[
+					16,
+					70
+				],
+				[
+					8,
+					82
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					64,
+					124
+				],
+				[
+					70,
+					134
+				],
+				[
+					84,
+					136
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					48,
+					44
+				],
+				[
+					66,
+					52
+				],
+				[
+					84,
+					48
+				]
+			]
+		}
+	],
+	"edificios": {
+		"casa_costurera": {
+			"rect": [
+				1,
+				112,
+				8,
+				126
+			],
+			"puerta": [
+				8,
+				119
+			],
+			"mira": "e",
+			"uso": "bar_jefe"
+		}
+	},
+	"hito": {
+		"tipo": "reloj",
+		"pos": [
+			57,
+			21
+		],
+		"alto": 28
+	},
+	"peleas": [
+		{
+			"id": "j1",
+			"pos": [
+				70,
+				30
+			],
+			"lugar": "reloj"
+		},
+		{
+			"id": "j2",
+			"pos": [
+				28,
+				29
+			],
+			"lugar": "ropa_tendida",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "j3",
+			"pos": [
+				46,
+				76
+			],
+			"lugar": "ropa_tendida"
+		},
+		{
+			"id": "j4",
+			"pos": [
+				110,
+				57
+			],
+			"lugar": "petanca"
+		},
+		{
+			"id": "j5",
+			"pos": [
+				124,
+				100
+			],
+			"lugar": "soportales",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "j6",
+			"pos": [
+				64,
+				124
+			],
+			"lugar": "bancos"
+		},
+		{
+			"id": "j7",
+			"pos": [
+				100,
+				128
+			],
+			"lugar": "hogar"
+		}
+	],
+	"jefe": [
+		24,
+		119
+	],
+	"maestro": [
+		153,
+		132
+	],
+	"puesto": [
+		88,
+		40
+	]
+}

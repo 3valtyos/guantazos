@@ -1,0 +1,64 @@
+# Palabras que no puede llevar un apodo de la clasificación (documento:
+# «Nombre: un apodo de hasta 12 caracteres, con filtro de insultos»).
+# Una por línea, en minúsculas y sin tildes. Se buscan dentro del apodo
+# después de quitar tildes, espacios y trucos (0→o, 1→i, 3→e, 4→a, 5→s, @→a).
+# Añade las que quieras.
+puta
+puto
+putas
+gilipolla
+cabron
+mierda
+polla
+cojon
+joder
+follar
+zorra
+maricon
+marica
+subnormal
+retrasad
+mongol
+imbecil
+idiota
+gordo
+negrata
+sudaca
+panchito
+gitan
+nazi
+hitler
+violad
+pedofil
+pederast
+cancer
+sida
+sexo
+porno
+pene
+vagina
+chupa
+mamon
+capullo
+hijoput
+hdp
+malparid
+pendej
+culero
+verga
+chinga
+fuck
+shit
+bitch
+cunt
+dick
+cock
+pussy
+nigg
+nigga
+fag
+whore
+slut
+rape
+retard
+kkk

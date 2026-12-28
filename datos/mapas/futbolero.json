@@ -1,0 +1,644 @@
+{
+	"_nota": "Mapa provisional del Futbolero (capítulo 4): calles curvas que rodean un estadio viejo por el norte y el oeste. Al campo se entra por dos túneles de vestuarios que cruzan las gradas; el árbitro espera en el medio campo. Al norte, pistas de barrio; al oeste, el barrio de la peña con calles que se cruzan. El punto alto son los focos del estadio. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		170,
+		140
+	],
+	"estilo": "futbolero",
+	"inicio": [
+		56,
+		8
+	],
+	"mirada_inicio": 180,
+	"calles": [
+		{
+			"id": "avenida_de_la_pena",
+			"tipo": "ancha",
+			"ancho": 11,
+			"curva": true,
+			"puntos": [
+				[
+					56,
+					0
+				],
+				[
+					56,
+					14
+				],
+				[
+					50,
+					34
+				],
+				[
+					40,
+					52
+				]
+			]
+		},
+		{
+			"id": "ronda_del_estadio",
+			"tipo": "media",
+			"ancho": 9,
+			"curva": true,
+			"puntos": [
+				[
+					40,
+					52
+				],
+				[
+					62,
+					46
+				],
+				[
+					86,
+					44
+				],
+				[
+					120,
+					42
+				],
+				[
+					150,
+					40
+				],
+				[
+					163,
+					28
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_grada",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					86,
+					44
+				],
+				[
+					81,
+					70
+				],
+				[
+					79,
+					100
+				],
+				[
+					73,
+					124
+				],
+				[
+					70,
+					131
+				]
+			]
+		},
+		{
+			"id": "calle_de_los_socios",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					40,
+					52
+				],
+				[
+					27,
+					76
+				],
+				[
+					23,
+					104
+				],
+				[
+					36,
+					126
+				],
+				[
+					70,
+					131
+				]
+			]
+		},
+		{
+			"id": "calle_del_bombo",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": false,
+			"puntos": [
+				[
+					27,
+					76
+				],
+				[
+					52,
+					80
+				],
+				[
+					80,
+					84
+				]
+			]
+		},
+		{
+			"id": "calle_del_banderin",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": false,
+			"puntos": [
+				[
+					23,
+					104
+				],
+				[
+					50,
+					106
+				],
+				[
+					78,
+					109
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_bufanda",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					50,
+					34
+				],
+				[
+					26,
+					28
+				],
+				[
+					11,
+					40
+				],
+				[
+					11,
+					60
+				],
+				[
+					27,
+					76
+				]
+			]
+		},
+		{
+			"id": "calle_de_las_pistas",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": false,
+			"puntos": [
+				[
+					117,
+					24
+				],
+				[
+					141,
+					23
+				],
+				[
+					163,
+					28
+				]
+			]
+		},
+		{
+			"id": "calle_del_kiosco",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					56,
+					12
+				],
+				[
+					74,
+					16
+				],
+				[
+					89,
+					24
+				],
+				[
+					117,
+					24
+				]
+			]
+		},
+		{
+			"id": "tunel_norte",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"puntos": [
+				[
+					129,
+					42
+				],
+				[
+					129,
+					70
+				]
+			]
+		},
+		{
+			"id": "tunel_oeste",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"puntos": [
+				[
+					80,
+					94
+				],
+				[
+					104,
+					94
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_taquilla",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"puntos": [
+				[
+					89,
+					24
+				],
+				[
+					86,
+					44
+				]
+			]
+		},
+		{
+			"id": "calle_del_kiosco_sur",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"puntos": [
+				[
+					117,
+					24
+				],
+				[
+					120,
+					42
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "playa",
+			"abre": "siempre",
+			"puntos": [
+				[
+					56,
+					8
+				],
+				[
+					56,
+					0
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "jubilados",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					70,
+					131
+				],
+				[
+					70,
+					140
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"estadio": {
+		"rect": [
+			92,
+			56,
+			166,
+			134
+		],
+		"campo": [
+			102,
+			68,
+			156,
+			122
+		]
+	},
+	"plazas": [
+		{
+			"id": "campo",
+			"rect": [
+				102,
+				68,
+				156,
+				122
+			],
+			"suelo": "cesped"
+		},
+		{
+			"id": "plaza_entrada",
+			"centro": [
+				56,
+				10
+			],
+			"radio": 6
+		},
+		{
+			"id": "plaza_pena",
+			"centro": [
+				50,
+				34
+			],
+			"radio": 8
+		},
+		{
+			"id": "pista_oeste",
+			"rect": [
+				3,
+				46,
+				21,
+				66
+			],
+			"suelo": "pista"
+		},
+		{
+			"id": "plaza_socios",
+			"centro": [
+				36,
+				124
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_grada",
+			"centro": [
+				86,
+				44
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_bombo",
+			"centro": [
+				52,
+				80
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_banderin",
+			"centro": [
+				50,
+				106
+			],
+			"radio": 8
+		},
+		{
+			"id": "pista_norte",
+			"rect": [
+				128,
+				15,
+				154,
+				31
+			],
+			"suelo": "pista"
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				129,
+				61
+			],
+			"calle": "tunel_norte",
+			"tipo": "tunel"
+		},
+		{
+			"pos": [
+				97,
+				94
+			],
+			"calle": "tunel_oeste",
+			"tipo": "tunel"
+		},
+		{
+			"pos": [
+				64,
+				46
+			],
+			"calle": "ronda_del_estadio",
+			"tipo": "arco"
+		}
+	],
+	"callejones": [
+		{
+			"id": "callejon_palco",
+			"premio": "maestro",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					100,
+					44
+				],
+				[
+					100,
+					51
+				],
+				[
+					107,
+					53
+				],
+				[
+					112,
+					57
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					23,
+					104
+				],
+				[
+					10,
+					114
+				],
+				[
+					12,
+					132
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					117,
+					24
+				],
+				[
+					105,
+					12
+				],
+				[
+					96,
+					5
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					44,
+					60
+				],
+				[
+					62,
+					64
+				],
+				[
+					80,
+					70
+				]
+			]
+		}
+	],
+	"edificios": {
+		"vestuario": {
+			"rect": [
+				93,
+				100,
+				102,
+				112
+			],
+			"puerta": [
+				102,
+				106
+			],
+			"mira": "e",
+			"uso": "bar_jefe"
+		},
+		"palco": {
+			"entrable": true,
+			"rect": [
+				106,
+				57,
+				118,
+				66
+			],
+			"puerta": [
+				112,
+				57
+			],
+			"mira": "n",
+			"uso": "palco"
+		}
+	},
+	"hito": {
+		"tipo": "focos",
+		"pos": [
+			129,
+			95
+		],
+		"alto": 30
+	},
+	"peleas": [
+		{
+			"id": "f1",
+			"pos": [
+				50,
+				34
+			],
+			"lugar": "bar_pena"
+		},
+		{
+			"id": "f2",
+			"pos": [
+				12,
+				56
+			],
+			"lugar": "pista",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "f3",
+			"pos": [
+				36,
+				124
+			],
+			"lugar": "aparcamiento"
+		},
+		{
+			"id": "f4",
+			"pos": [
+				86,
+				44
+			],
+			"lugar": "taquillas"
+		},
+		{
+			"id": "f5",
+			"pos": [
+				141,
+				23
+			],
+			"lugar": "pista",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "f6",
+			"pos": [
+				52,
+				80
+			],
+			"lugar": "bombos"
+		},
+		{
+			"id": "f7",
+			"pos": [
+				50,
+				106
+			],
+			"lugar": "bancos"
+		}
+	],
+	"jefe": [
+		129,
+		95
+	],
+	"maestro": [
+		112,
+		62
+	],
+	"puesto": [
+		80,
+		72
+	]
+}

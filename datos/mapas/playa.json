@@ -1,0 +1,934 @@
+{
+	"_nota": "Mapa provisional de Playa (capítulo 3): pueblo marinero al oeste y la playa al este, separados por un paseo marítimo curvo. En la arena, un laberinto de casetas y chiringuitos; un muelle bajo el que se pasa; una cala escondida entre rocas, y el barco del pirata encallado en la orilla como punto alto. El agua es el límite del barrio. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		170,
+		140
+	],
+	"inicio": [
+		8,
+		54
+	],
+	"mirada_inicio": 90,
+	"calles": [
+		{
+			"id": "calle_entrada",
+			"tipo": "media",
+			"ancho": 9,
+			"curva": false,
+			"puntos": [
+				[
+					0,
+					54
+				],
+				[
+					14,
+					54
+				]
+			]
+		},
+		{
+			"id": "paseo_maritimo",
+			"tipo": "ancha",
+			"ancho": 10,
+			"curva": true,
+			"puntos": [
+				[
+					96,
+					2
+				],
+				[
+					108,
+					30
+				],
+				[
+					104,
+					62
+				],
+				[
+					94,
+					92
+				],
+				[
+					74,
+					118
+				],
+				[
+					52,
+					136
+				]
+			]
+		},
+		{
+			"id": "calle_del_sol",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					14,
+					54
+				],
+				[
+					34,
+					36
+				],
+				[
+					58,
+					24
+				],
+				[
+					84,
+					18
+				],
+				[
+					105,
+					22
+				]
+			]
+		},
+		{
+			"id": "avenida_del_mar",
+			"tipo": "ancha",
+			"ancho": 11,
+			"curva": true,
+			"puntos": [
+				[
+					14,
+					54
+				],
+				[
+					40,
+					64
+				],
+				[
+					66,
+					62
+				],
+				[
+					102,
+					60
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_lonja",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					14,
+					54
+				],
+				[
+					18,
+					82
+				],
+				[
+					36,
+					104
+				],
+				[
+					60,
+					118
+				],
+				[
+					78,
+					115
+				]
+			]
+		},
+		{
+			"id": "calle_de_las_redes",
+			"tipo": "estrecha",
+			"ancho": 5,
+			"curva": false,
+			"puntos": [
+				[
+					34,
+					36
+				],
+				[
+					40,
+					64
+				]
+			]
+		},
+		{
+			"id": "calle_del_faro",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					66,
+					62
+				],
+				[
+					62,
+					90
+				],
+				[
+					60,
+					118
+				]
+			]
+		},
+		{
+			"id": "calle_alta",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					58,
+					24
+				],
+				[
+					54,
+					8
+				],
+				[
+					78,
+					4
+				],
+				[
+					96,
+					3
+				]
+			]
+		},
+		{
+			"id": "pasaje_lonja_n",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					80,
+					21
+				],
+				[
+					80,
+					31
+				]
+			]
+		},
+		{
+			"id": "pasaje_lonja_s",
+			"tipo": "pasaje",
+			"ancho": 4,
+			"curva": false,
+			"puntos": [
+				[
+					82,
+					57
+				],
+				[
+					82,
+					43
+				]
+			]
+		}
+	],
+	"plazas": [
+		{
+			"id": "plaza_entrada",
+			"centro": [
+				10,
+				54
+			],
+			"radio": 6
+		},
+		{
+			"id": "plaza_t1",
+			"centro": [
+				34,
+				36
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_t2",
+			"centro": [
+				40,
+				64
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_t3",
+			"centro": [
+				18,
+				84
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_t4",
+			"centro": [
+				66,
+				62
+			],
+			"radio": 9
+		},
+		{
+			"id": "plaza_t5",
+			"centro": [
+				60,
+				118
+			],
+			"radio": 8
+		},
+		{
+			"id": "claro_norte",
+			"centro": [
+				127,
+				30
+			],
+			"radio": 8,
+			"suelo": "arena"
+		},
+		{
+			"id": "claro_sur",
+			"centro": [
+				120,
+				82
+			],
+			"radio": 8,
+			"suelo": "arena"
+		},
+		{
+			"id": "playa_barco",
+			"centro": [
+				104,
+				112
+			],
+			"radio": 11,
+			"suelo": "arena"
+		}
+	],
+	"patios": [
+		{
+			"id": "patio_lonja",
+			"rect": [
+				72,
+				31,
+				90,
+				43
+			]
+		}
+	],
+	"agua": [
+		{
+			"id": "mar",
+			"poligono": [
+				[
+					140,
+					0
+				],
+				[
+					150,
+					30
+				],
+				[
+					146,
+					62
+				],
+				[
+					136,
+					96
+				],
+				[
+					116,
+					124
+				],
+				[
+					98,
+					140
+				],
+				[
+					170,
+					140
+				],
+				[
+					170,
+					0
+				]
+			]
+		}
+	],
+	"arena": [
+		{
+			"id": "playa",
+			"poligono": [
+				[
+					100,
+					0
+				],
+				[
+					140,
+					0
+				],
+				[
+					150,
+					30
+				],
+				[
+					146,
+					62
+				],
+				[
+					136,
+					96
+				],
+				[
+					116,
+					124
+				],
+				[
+					98,
+					140
+				],
+				[
+					58,
+					140
+				],
+				[
+					78,
+					121
+				],
+				[
+					98,
+					94
+				],
+				[
+					108,
+					62
+				],
+				[
+					112,
+					30
+				]
+			]
+		},
+		{
+			"id": "cala",
+			"centro": [
+				160,
+				10
+			],
+			"radio": 7
+		}
+	],
+	"muelles": [
+		{
+			"id": "muelle",
+			"puntos": [
+				[
+					106,
+					50
+				],
+				[
+					168,
+					50
+				]
+			],
+			"ancho": 5
+		}
+	],
+	"obstaculos": [
+		{
+			"tipo": "roca",
+			"poligono": [
+				[
+					142,
+					2
+				],
+				[
+					150,
+					0
+				],
+				[
+					152,
+					8
+				],
+				[
+					149,
+					13
+				],
+				[
+					144,
+					14
+				],
+				[
+					141,
+					8
+				]
+			]
+		},
+		{
+			"tipo": "roca",
+			"poligono": [
+				[
+					150,
+					21
+				],
+				[
+					158,
+					21
+				],
+				[
+					166,
+					18
+				],
+				[
+					168,
+					25
+				],
+				[
+					158,
+					29
+				],
+				[
+					151,
+					28
+				]
+			]
+		},
+		{
+			"tipo": "roca",
+			"poligono": [
+				[
+					166,
+					0
+				],
+				[
+					170,
+					0
+				],
+				[
+					170,
+					9
+				],
+				[
+					167,
+					6
+				]
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				109.0,
+				9,
+				121.0,
+				13
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				125.0,
+				9,
+				139.0,
+				13
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				112.6,
+				16,
+				126.6,
+				20
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				130.1,
+				16,
+				140.1,
+				20
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				138.1,
+				23,
+				142.1,
+				27
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				138.6,
+				30,
+				146.6,
+				34
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				113.7,
+				37,
+				119.7,
+				41
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				135.2,
+				37,
+				143.2,
+				41
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				111.4,
+				58,
+				123.4,
+				62
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				127.4,
+				58,
+				137.4,
+				62
+			]
+		},
+		{
+			"tipo": "chiringuito",
+			"rect": [
+				111.4,
+				65,
+				127.4,
+				69
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				130.9,
+				65,
+				140.9,
+				69
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				128.8,
+				72,
+				136.8,
+				76
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				131.0,
+				79,
+				137.0,
+				83
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				103.0,
+				86,
+				109.0,
+				90
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				131.0,
+				86,
+				135.0,
+				90
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				101.4,
+				93,
+				113.4,
+				97
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				116.6,
+				93,
+				124.6,
+				97
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				116.7,
+				100,
+				124.7,
+				104
+			]
+		},
+		{
+			"tipo": "caseta",
+			"rect": [
+				118.2,
+				107,
+				122.2,
+				111
+			]
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				128,
+				50
+			],
+			"calle": "playa",
+			"tipo": "muelle"
+		},
+		{
+			"pos": [
+				80,
+				26
+			],
+			"calle": "pasaje_lonja_n",
+			"tipo": "arco"
+		},
+		{
+			"pos": [
+				82,
+				50
+			],
+			"calle": "pasaje_lonja_s",
+			"tipo": "arco"
+		}
+	],
+	"callejones": [
+		{
+			"id": "paso_cala",
+			"premio": "maestro",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					140,
+					22
+				],
+				[
+					148,
+					17
+				],
+				[
+					156,
+					11
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					47,
+					28
+				],
+				[
+					44,
+					16
+				],
+				[
+					33,
+					12
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					24,
+					94
+				],
+				[
+					12,
+					106
+				],
+				[
+					20,
+					120
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					63,
+					88
+				],
+				[
+					76,
+					93
+				],
+				[
+					90,
+					97
+				]
+			]
+		}
+	],
+	"edificios": {
+		"barco": {
+			"rect": [
+				116,
+				114,
+				136,
+				130
+			],
+			"puerta": [
+				116,
+				120
+			],
+			"mira": "o",
+			"uso": "barco"
+		}
+	},
+	"hito": {
+		"tipo": "barco",
+		"pos": [
+			126,
+			122
+		],
+		"alto": 22
+	},
+	"peleas": [
+		{
+			"id": "y1",
+			"pos": [
+				34,
+				36
+			],
+			"lugar": "lonja"
+		},
+		{
+			"id": "y2",
+			"pos": [
+				40,
+				64
+			],
+			"lugar": "terraza",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "y3",
+			"pos": [
+				18,
+				84
+			],
+			"lugar": "redes"
+		},
+		{
+			"id": "y4",
+			"pos": [
+				66,
+				62
+			],
+			"lugar": "heladeria"
+		},
+		{
+			"id": "y5",
+			"pos": [
+				60,
+				118
+			],
+			"lugar": "barcas"
+		},
+		{
+			"id": "y6",
+			"pos": [
+				127,
+				30
+			],
+			"lugar": "casetas",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "y7",
+			"pos": [
+				120,
+				82
+			],
+			"lugar": "chiringuito"
+		}
+	],
+	"jefe": [
+		104,
+		112
+	],
+	"maestro": [
+		161,
+		9
+	],
+	"puesto": [
+		99,
+		73
+	],
+	"salidas": [
+		{
+			"a": "obras",
+			"abre": "siempre",
+			"puntos": [
+				[
+					8,
+					54
+				],
+				[
+					0,
+					54
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "futbolero",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					56,
+					132
+				],
+				[
+					56,
+					140
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"estilo": "playa"
+}

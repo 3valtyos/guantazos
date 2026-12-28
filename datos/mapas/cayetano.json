@@ -1,0 +1,632 @@
+{
+	"_nota": "Mapa provisional de Cayetano (capítulo 6): una avenida en diagonal con chalés, de la que salen pasillos entre setos altos. Club de tenis al noreste, campo de golf al oeste y una plaza de toros pequeña al sur, donde espera el jefe. El punto alto es la bandera de la plaza. Los callejones ocultos están detrás de los setos. Coordenadas en metros: x hacia el este, z hacia el sur.",
+	"tam": [
+		160,
+		140
+	],
+	"estilo": "cayetano",
+	"inicio": [
+		152,
+		96
+	],
+	"mirada_inicio": 270,
+	"calles": [
+		{
+			"id": "avenida_de_los_chales",
+			"tipo": "ancha",
+			"ancho": 11,
+			"curva": true,
+			"puntos": [
+				[
+					160,
+					96
+				],
+				[
+					130,
+					84
+				],
+				[
+					100,
+					70
+				],
+				[
+					70,
+					56
+				],
+				[
+					40,
+					40
+				],
+				[
+					12,
+					30
+				]
+			]
+		},
+		{
+			"id": "calle_del_club_oeste",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					100,
+					70
+				],
+				[
+					103,
+					48
+				],
+				[
+					108,
+					34
+				]
+			]
+		},
+		{
+			"id": "calle_del_club_este",
+			"tipo": "media",
+			"ancho": 8,
+			"curva": true,
+			"puntos": [
+				[
+					130,
+					84
+				],
+				[
+					140,
+					60
+				],
+				[
+					138,
+					34
+				]
+			]
+		},
+		{
+			"id": "calle_de_la_plaza",
+			"tipo": "media",
+			"ancho": 8,
+			"puntos": [
+				[
+					70,
+					56
+				],
+				[
+					74,
+					76
+				],
+				[
+					76,
+					92
+				]
+			]
+		},
+		{
+			"id": "pasillo_de_setos_1",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"curva": false,
+			"puntos": [
+				[
+					100,
+					70
+				],
+				[
+					104,
+					92
+				],
+				[
+					100,
+					110
+				],
+				[
+					106,
+					128
+				]
+			]
+		},
+		{
+			"id": "pasillo_de_setos_2",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"curva": false,
+			"puntos": [
+				[
+					130,
+					84
+				],
+				[
+					127,
+					110
+				],
+				[
+					106,
+					128
+				]
+			]
+		},
+		{
+			"id": "pasillo_de_setos_3",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"curva": false,
+			"puntos": [
+				[
+					104,
+					92
+				],
+				[
+					127,
+					110
+				]
+			]
+		},
+		{
+			"id": "puerta_de_cuadrillas",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"puntos": [
+				[
+					48,
+					112
+				],
+				[
+					64,
+					112
+				]
+			]
+		},
+		{
+			"id": "calle_del_golf",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					40,
+					40
+				],
+				[
+					38,
+					56
+				],
+				[
+					42,
+					70
+				]
+			]
+		},
+		{
+			"id": "calle_del_hoyo",
+			"tipo": "estrecha",
+			"ancho": 6,
+			"curva": true,
+			"puntos": [
+				[
+					34,
+					98
+				],
+				[
+					44,
+					108
+				],
+				[
+					48,
+					112
+				]
+			]
+		},
+		{
+			"id": "pasillo_sur",
+			"tipo": "pasaje",
+			"ancho": 4.5,
+			"curva": true,
+			"puntos": [
+				[
+					106,
+					128
+				],
+				[
+					94,
+					126
+				],
+				[
+					84,
+					121
+				]
+			]
+		},
+		{
+			"id": "calle_de_las_cocheras",
+			"tipo": "media",
+			"ancho": 7,
+			"curva": true,
+			"puntos": [
+				[
+					152,
+					96
+				],
+				[
+					150,
+					74
+				],
+				[
+					140,
+					60
+				]
+			]
+		},
+		{
+			"id": "bajada_a_fantasma",
+			"tipo": "estrecha",
+			"ancho": 7,
+			"curva": false,
+			"puntos": [
+				[
+					127,
+					110
+				],
+				[
+					126,
+					140
+				]
+			]
+		}
+	],
+	"salidas": [
+		{
+			"a": "jubilados",
+			"abre": "siempre",
+			"puntos": [
+				[
+					152,
+					96
+				],
+				[
+					160,
+					96
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "fantasma",
+			"abre": "jefe_vencido",
+			"puntos": [
+				[
+					126,
+					132
+				],
+				[
+					126,
+					140
+				]
+			],
+			"ancho": 9
+		},
+		{
+			"a": "superheroes",
+			"abre": "fantasma:jefe_vencido",
+			"puntos": [
+				[
+					14,
+					72
+				],
+				[
+					0,
+					72
+				]
+			],
+			"ancho": 9
+		}
+	],
+	"plaza_toros": {
+		"centro": [
+			76,
+			112
+		],
+		"radio": 14,
+		"grada": 22
+	},
+	"plazas": [
+		{
+			"id": "ruedo",
+			"centro": [
+				76,
+				112
+			],
+			"radio": 14,
+			"suelo": "arena"
+		},
+		{
+			"id": "club_de_tenis",
+			"rect": [
+				96,
+				6,
+				148,
+				34
+			],
+			"suelo": "tenis"
+		},
+		{
+			"id": "campo_de_golf",
+			"poligono": [
+				[
+					6,
+					48
+				],
+				[
+					36,
+					54
+				],
+				[
+					54,
+					74
+				],
+				[
+					52,
+					92
+				],
+				[
+					34,
+					100
+				],
+				[
+					6,
+					96
+				]
+			],
+			"suelo": "golf"
+		},
+		{
+			"id": "plaza_entrada",
+			"centro": [
+				152,
+				96
+			],
+			"radio": 6
+		},
+		{
+			"id": "rotonda_chales",
+			"centro": [
+				130,
+				84
+			],
+			"radio": 8
+		},
+		{
+			"id": "plaza_setos",
+			"centro": [
+				70,
+				56
+			],
+			"radio": 8
+		},
+		{
+			"id": "rotonda_golf",
+			"centro": [
+				40,
+				40
+			],
+			"radio": 9
+		},
+		{
+			"id": "jardin",
+			"centro": [
+				104,
+				92
+			],
+			"radio": 8
+		},
+		{
+			"id": "piscina",
+			"centro": [
+				106,
+				128
+			],
+			"radio": 8
+		},
+		{
+			"id": "hoyo_18",
+			"centro": [
+				32,
+				102
+			],
+			"radio": 8,
+			"suelo": "golf"
+		}
+	],
+	"arcos": [
+		{
+			"pos": [
+				76,
+				95
+			],
+			"calle": "calle_de_la_plaza",
+			"tipo": "arco"
+		},
+		{
+			"pos": [
+				56,
+				112
+			],
+			"calle": "puerta_de_cuadrillas",
+			"tipo": "arco"
+		}
+	],
+	"callejones": [
+		{
+			"id": "tras_el_seto",
+			"premio": "maestro",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					127,
+					110
+				],
+				[
+					140,
+					118
+				],
+				[
+					151,
+					130
+				]
+			]
+		},
+		{
+			"id": "callejon_comida",
+			"premio": "comida",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					103,
+					48
+				],
+				[
+					88,
+					44
+				],
+				[
+					80,
+					34
+				]
+			]
+		},
+		{
+			"id": "callejon_dinero",
+			"premio": "dinero",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					12,
+					30
+				],
+				[
+					10,
+					16
+				],
+				[
+					24,
+					8
+				]
+			]
+		},
+		{
+			"id": "callejon_atajo",
+			"premio": "atajo",
+			"ancho": 3.0,
+			"puntos": [
+				[
+					74,
+					76
+				],
+				[
+					88,
+					82
+				],
+				[
+					100,
+					82
+				]
+			]
+		}
+	],
+	"edificios": {
+		"toriles": {
+			"rect": [
+				70,
+				126,
+				82,
+				132
+			],
+			"puerta": [
+				76,
+				126
+			],
+			"mira": "n",
+			"uso": "bar_jefe"
+		}
+	},
+	"hito": {
+		"tipo": "bandera",
+		"pos": [
+			76,
+			91
+		],
+		"alto": 24
+	},
+	"peleas": [
+		{
+			"id": "k1",
+			"pos": [
+				130,
+				84
+			],
+			"lugar": "chales"
+		},
+		{
+			"id": "k2",
+			"pos": [
+				121,
+				20
+			],
+			"lugar": "tenis",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "k3",
+			"pos": [
+				70,
+				56
+			],
+			"lugar": "setos"
+		},
+		{
+			"id": "k4",
+			"pos": [
+				32,
+				102
+			],
+			"lugar": "golf"
+		},
+		{
+			"id": "k5",
+			"pos": [
+				104,
+				92
+			],
+			"lugar": "jardin",
+			"reto": "sin_que_te_toquen"
+		},
+		{
+			"id": "k6",
+			"pos": [
+				106,
+				128
+			],
+			"lugar": "piscina"
+		},
+		{
+			"id": "k7",
+			"pos": [
+				40,
+				40
+			],
+			"lugar": "rotonda"
+		}
+	],
+	"jefe": [
+		76,
+		112
+	],
+	"maestro": [
+		151,
+		130
+	],
+	"puesto": [
+		86,
+		63
+	]
+}
